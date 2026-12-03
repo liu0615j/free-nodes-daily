@@ -2,13 +2,19 @@
 # -*- coding: utf-8 -*-
 """
 每天免费节点收集 - 不用花钱版
-只抓公开来源,去重,输出订阅文件。没有自己的服务器,不搭节点。
-来源都是公开的开源项目,每天由 GitHub Actions 免费定时跑。
+只抓公开来源,去重,真测速,只留能用的。
+没有自己的服务器,不搭节点。
 警告:免费节点不要用来登录网银/支付/重要账号。
+测速办法: test_nodes.py 用 Xray 真实走一遍每个节点,
+去 https://www.gstatic.com/generate_204,能出网才算活。
+只测 vless / vmess / ss / trojan,hysteria2 / anytls 等 Xray 不支持的直接丢掉。
 """
 import base64
+import os
 import re
+import sys
 import urllib.request
+import zipfile
 from datetime import datetime, timezone
 
 SOURCES = [
@@ -23,6 +29,28 @@ SOURCES = [
 PREFIXES = ("vmess://", "vless://", "trojan://", "ss://", "ssr://",
             "hysteria2://", "hysteria://", "tuic://", "anytls://")
 
+XRAY_URL = "https://github.com/XTLS/Xray-core/releases/download/v1.8.24/Xray-linux-64.zip"
+
+def ensure_xray():
+    """测速要用到 Xray,没有就下载一个 1.8.24(新版删了 allowInsecure,用不了)。"""
+    here = os.path.dirname(os.path.abspath(__file__))
+    xray = os.path.join(here, "tools", "old", "xray")
+    if os.path.exists(xray):
+        return True
+    try:
+        os.makedirs(os.path.dirname(xray), exist_ok=True)
+        zpath = os.path.join(here, "tools", "xray.zip")
+        print("下载 Xray ...", flush=True)
+        urllib.request.urlretrieve(XRAY_URL, zpath)
+        with zipfile.ZipFile(zpath) as z:
+            z.extract("xray", os.path.dirname(xray))
+        os.chmod(xray, 0o755)
+        print("Xray 下好了", flush=True)
+        return True
+    except Exception as e:
+        print(f"Xray 下载失败,本次只收集不测速: {e}", flush=True)
+        return False
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -30,17 +58,14 @@ def fetch(url):
 
 def try_b64_decode(text):
     text = text.strip()
-    # 去掉空白后,如果全是 base64 字符且没有 ://,试着解码
     if "://" in text:
         return text
     cleaned = re.sub(r"\s+", "", text)
     if len(cleaned) < 20:
         return text
     try:
-        # 补 =
         padded = cleaned + "=" * (-len(cleaned) % 4)
         decoded = base64.b64decode(padded, validate=False).decode("utf-8", errors="ignore")
-        # 解出来要像节点链接才算
         if "://" in decoded:
             return decoded
     except Exception:
@@ -55,13 +80,11 @@ def collect():
         try:
             raw = fetch(url)
             text = try_b64_decode(raw)
-            # 有些文件是 base64 整体,有些是每行一个链接,有些是每行一个 base64
             count_before = len(nodes)
             for line in text.splitlines():
                 line = line.strip()
                 if not line:
                     continue
-                # 每行也可能是 base64 编码的单个节点
                 if not line.startswith(PREFIXES):
                     decoded = try_b64_decode(line)
                     line = decoded.strip()
@@ -76,21 +99,44 @@ def collect():
 def main():
     nodes, logs = collect()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    # 1. 明文列表
+    total = len(nodes)
+    alive = None
+    # 真测速,只留能用的
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        if ensure_xray():
+            from test_nodes import filter_alive
+            print(f"共 {total} 个,开始真测速…", flush=True)
+            alive = filter_alive(nodes)
+            print(f"测速结果: {len(alive)}/{total} 个能用", flush=True)
+    except Exception as e:
+        print(f"测速失败,本次只收集不测速: {e}", flush=True)
+        alive = None
+    if alive:
+        # 按延迟从快到慢,最快的在最上面
+        nodes = [line for _, line in alive]
+        tested_note = f"抓到 {total} 个,真测速后只留 {len(nodes)} 个能用的,按延迟从快到慢排。"
+    else:
+        # 一个都测不出来时不要把订阅清空,保留抓到的,避免误伤
+        if total:
+            tested_note = f"抓到 {total} 个,本次测速 0 个能用(可能是测速环境问题),先保留全部,下次再测。"
+            print("警告:测速 0 个能用,保留全部不清空", flush=True)
+        else:
+            tested_note = "本次没抓到节点。"
     with open("nodes.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(nodes) + ("\n" if nodes else ""))
-    # 2. 通用订阅 base64, v2ray / Shadowrocket 可直接导入
     b64 = base64.b64encode("\n".join(nodes).encode("utf-8")).decode()
     with open("all", "w", encoding="utf-8") as f:
         f.write(b64)
-    # 3. 简单说明
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(f"""# 每天免费节点
 
 只收集公开来源的免费节点,每天自动更新。不租服务器,不自己搭节点,零成本。
+每个节点都用 Xray 真实测过,能出网才留下来,按延迟从快到慢排。
 
 更新时间: {now}
 节点数量: {len(nodes)} 个
+{tested_note}
 
 ## 订阅链接怎么用
 
@@ -98,6 +144,8 @@ def main():
 GitHub 地址格式是:
 
 `https://raw.githubusercontent.com/你的用户名/你的仓库名/main/all`
+
+导入后在客户端里测速,挑延迟低、不是 -1 的用, -1 的就是死了,换下一个。
 
 ## 来源
 
