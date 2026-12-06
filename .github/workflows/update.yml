@@ -1,0 +1,37 @@
+name: 每日更新节点
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 抓取并测速
+        run: python3 collect.py
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add nodes.txt all README.md
+          if git diff --cached --quiet; then
+            echo "没有变化，无需提交"
+          else
+            git commit -m "每日更新：$(date -u +%Y-%m-%d) 节点"
+            git push
+          fi
