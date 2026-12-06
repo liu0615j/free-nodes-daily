@@ -2,7 +2,7 @@ name: 每日更新节点
 
 on:
   schedule:
-    - cron: '30 0 * * *'
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
