@@ -128,6 +128,13 @@ def main():
     b64 = base64.b64encode("\n".join(nodes).encode("utf-8")).decode()
     with open("all", "w", encoding="utf-8") as f:
         f.write(b64)
+    # 同时生成 Clash 订阅转换版，供 Shadowrocket 直接订阅
+    try:
+        from to_clash import convert_lines
+        n_clash = convert_lines(nodes, "clash.yaml")
+        print(f"已生成 clash.yaml: {n_clash} 个节点", flush=True)
+    except Exception as e:
+        print(f"生成 clash.yaml 失败: {e}", flush=True)
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(f"""# 每天免费节点
 
