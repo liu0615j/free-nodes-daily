@@ -164,21 +164,23 @@ def test_one(args):
     out = parse_node(line)
     if not out:
         return idx, line, False, 0
-    # 把真地址换成本地转发口，Xray 不直连
+    # 有代理环境变量(我这边沙箱)才走本地转发口；没代理(GitHub Actions 里)
+    # 就直接连节点，不走转发，否则在 Actions 里会全测成 0 个。
     srv = None
     try:
-        if out["protocol"] in ("vless", "vmess"):
-            addr = out["settings"]["vnext"][0]["address"]
-            p = out["settings"]["vnext"][0]["port"]
-            lp, srv = start_forwarder(addr, p)
-            out["settings"]["vnext"][0]["address"] = "127.0.0.1"
-            out["settings"]["vnext"][0]["port"] = lp
-        elif out["protocol"] in ("shadowsocks", "trojan"):
-            addr = out["settings"]["servers"][0]["address"]
-            p = out["settings"]["servers"][0]["port"]
-            lp, srv = start_forwarder(addr, p)
-            out["settings"]["servers"][0]["address"] = "127.0.0.1"
-            out["settings"]["servers"][0]["port"] = lp
+        if _PROXY.hostname:
+            if out["protocol"] in ("vless", "vmess"):
+                addr = out["settings"]["vnext"][0]["address"]
+                p = out["settings"]["vnext"][0]["port"]
+                lp, srv = start_forwarder(addr, p)
+                out["settings"]["vnext"][0]["address"] = "127.0.0.1"
+                out["settings"]["vnext"][0]["port"] = lp
+            elif out["protocol"] in ("shadowsocks", "trojan"):
+                addr = out["settings"]["servers"][0]["address"]
+                p = out["settings"]["servers"][0]["port"]
+                lp, srv = start_forwarder(addr, p)
+                out["settings"]["servers"][0]["address"] = "127.0.0.1"
+                out["settings"]["servers"][0]["port"] = lp
     except Exception:
         if srv:
             try:
