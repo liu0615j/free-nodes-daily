@@ -1,8 +1,9 @@
-name: 每日更新节点
+name: 更新节点
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    # 每 6 小时抓一次，节点更新鲜（UTC 时间）
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,7 +22,20 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 安装依赖
+        run: pip install pyyaml
+
+      # 公开+私有一起抓、一起测速。私有订阅链接放在仓库 Secret 里：
+      # Settings -> Secrets and variables -> Actions -> New repository secret
+      # 名字 PRIVATE_NODE_SOURCES，值是你的订阅链接（多个用换行分隔）。
+      # 没配这个 Secret 时脚本就只抓公开来源，不会报错。
+      # 注意：私有/合并输出只生成在 Actions 的临时环境里，不提交、不上传，
+      # 跑完就没了。合并订阅要自己用，请在本地跑 python3 collect.py，
+      # 然后订阅 combined/all 或 combined/clash.yaml。
       - name: 抓取并测速
+        env:
+          PRIVATE_NODE_SOURCES: ${{ secrets.PRIVATE_NODE_SOURCES }}
+          PRIVATE_NODE_LINES: ${{ secrets.PRIVATE_NODE_LINES }}
         run: python3 collect.py
 
       - name: 提交更新
@@ -32,6 +46,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "没有变化，无需提交"
           else
-            git commit -m "每日更新：$(date -u +%Y-%m-%d) 节点"
+            git commit -m "更新：$(date -u +'%Y-%m-%d %H:%M UTC') 节点"
             git push
           fi
