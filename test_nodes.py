@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""测速：用 Xray 真实走一遍节点，去 https://www.gstatic.com/generate_204
+"""测速：真实走一遍节点，去 https://www.gstatic.com/generate_204
 只留能连通的。TCP 通不算数，必须能出网才算活。
+vless/vmess/ss/trojan 用 Xray 测；hysteria2/tuic/anytls 用 sing-box 测
+（collect.py 会自动下载两个二进制到 tools/，没有 sing-box 时这三类跳过）。
+延迟只算 curl 请求本身的时间，不含启动代理的等待，排序更准。
 用法: python3 test_nodes.py [nodes.txt] [alive.txt]
 """
 import base64, json, os, re, subprocess, sys, time, socket, urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-XRAY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "old", "xray")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+XRAY = os.path.join(_HERE, "tools", "old", "xray")
+SINGBOX = os.path.join(_HERE, "tools", "sing-box")
 TEST_URL = "https://www.gstatic.com/generate_204"
-TIMEOUT = 7
-WORKERS = 12
+TIMEOUT = int(os.environ.get("TEST_TIMEOUT", "5"))
+WORKERS = int(os.environ.get("TEST_WORKERS", "24"))
 
 def b64decode(s):
     s = s.strip().replace("-", "+").replace("_", "/")
@@ -88,12 +93,51 @@ def parse_trojan(url):
     return {"protocol": "trojan", "settings": {"servers": [{"address": p.hostname, "port": p.port or 443, "password": urllib.parse.unquote(p.username or ""), "email": ""}]}, "streamSettings": stream}
 
 def parse_node(line):
+    """Xray 能测的协议，返回 Xray outbound；测不了返回 None。"""
     line = line.strip()
     if line.startswith("vless://"): return parse_vless(line)
     if line.startswith("vmess://"): return parse_vmess(line)
     if line.startswith("ss://"): return parse_ss(line)
     if line.startswith("trojan://"): return parse_trojan(line)
-    return None  # hysteria2 / anytls 等 Xray 不支持，先不测，直接丢掉
+    return None
+
+def _tls_opts(q, host):
+    g = lambda k, d="": q.get(k, [d])[0]
+    tls = {"enabled": True, "server_name": g("sni", g("peer", host or "")),
+           "insecure": g("insecure", g("allowInsecure", "0")) in ("1", "true")}
+    if g("alpn"):
+        tls["alpn"] = g("alpn").split(",")
+    return tls
+
+def parse_singbox_node(line):
+    """hysteria2/tuic/anytls，返回 sing-box outbound；不是这三类返回 None。"""
+    line = line.strip()
+    scheme = line.split("://", 1)[0].lower() if "://" in line else ""
+    if scheme not in ("hysteria2", "hy2", "tuic", "anytls"):
+        return None
+    p = urllib.parse.urlparse(line)
+    if not p.hostname:
+        return None
+    q = urllib.parse.parse_qs(p.query)
+    g = lambda k, d="": q.get(k, [d])[0]
+    base = {"server": p.hostname, "server_port": p.port or 443,
+            "tls": _tls_opts(q, p.hostname)}
+    if scheme in ("hysteria2", "hy2"):
+        out = dict(base, type="hysteria2",
+                   password=urllib.parse.unquote(p.username or ""))
+        if g("obfs"):
+            out["obfs"] = {"type": g("obfs"),
+                           "password": g("obfs-password", g("obfs_password"))}
+        return out
+    if scheme == "tuic":
+        return dict(base, type="tuic",
+                    uuid=urllib.parse.unquote(p.username or ""),
+                    password=urllib.parse.unquote(p.password or ""),
+                    congestion_control=g("congestion_control",
+                                         g("congestion-controller", "bbr")),
+                    udp_relay_mode=g("udp_relay_mode", "native"))
+    return dict(base, type="anytls",
+                password=urllib.parse.unquote(p.username or ""))
 
 def free_port():
     s = socket.socket(); s.bind(("127.0.0.1", 0)); p = s.getsockname()[1]; s.close(); return p
@@ -162,13 +206,17 @@ def start_forwarder(host, port):
 def test_one(args):
     idx, line = args
     out = parse_node(line)
-    if not out:
+    sing_out = None if out else parse_singbox_node(line)
+    if not out and not sing_out:
+        return idx, line, False, 0
+    if sing_out and not os.path.exists(SINGBOX):
         return idx, line, False, 0
     # 有代理环境变量(我这边沙箱)才走本地转发口；没代理(GitHub Actions 里)
     # 就直接连节点，不走转发，否则在 Actions 里会全测成 0 个。
+    # 注意 hysteria2/tuic 是 UDP，沙箱的 TCP 转发测不了，Actions 里直连没问题。
     srv = None
     try:
-        if _PROXY.hostname:
+        if _PROXY.hostname and out:
             if out["protocol"] in ("vless", "vmess"):
                 addr = out["settings"]["vnext"][0]["address"]
                 p = out["settings"]["vnext"][0]["port"]
@@ -189,14 +237,22 @@ def test_one(args):
                 pass
         return idx, line, False, 0
     port = free_port()
-    cfg = {"log": {"loglevel": "none"}, "inbounds": [{"port": port, "listen": "127.0.0.1", "protocol": "socks", "settings": {"auth": "noauth", "udp": False}}],
-           "outbounds": [dict(out, tag="proxy"), {"protocol": "freedom", "tag": "direct"}]}
-    cfgpath = f"/tmp/xray-test-{port}.json"
+    if sing_out:
+        cfg = {"log": {"level": "error"},
+               "inbounds": [{"type": "socks", "tag": "in",
+                             "listen": "127.0.0.1", "listen_port": port}],
+               "outbounds": [dict(sing_out, tag="proxy")],
+               "route": {"final": "proxy"}}
+        binary = SINGBOX
+    else:
+        cfg = {"log": {"loglevel": "none"}, "inbounds": [{"port": port, "listen": "127.0.0.1", "protocol": "socks", "settings": {"auth": "noauth", "udp": False}}],
+               "outbounds": [dict(out, tag="proxy"), {"protocol": "freedom", "tag": "direct"}]}
+        binary = XRAY
+    cfgpath = f"/tmp/node-test-{port}.json"
     with open(cfgpath, "w") as f: json.dump(cfg, f)
-    proc = subprocess.Popen([XRAY, "run", "-c", cfgpath], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    proc = subprocess.Popen([binary, "run", "-c", cfgpath], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
-        t0 = time.time()
-        # 等 socks 口起来
+        # 等 socks 口起来（这段等待不计入延迟）
         for _ in range(20):
             try:
                 with socket.create_connection(("127.0.0.1", port), timeout=0.5): break
@@ -204,10 +260,12 @@ def test_one(args):
                 time.sleep(0.15)
         else:
             return idx, line, False, 0
-        r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "--socks5-hostname", f"127.0.0.1:{port}", "--max-time", str(TIMEOUT), TEST_URL],
+        r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code} %{time_total}", "--socks5-hostname", f"127.0.0.1:{port}", "--max-time", str(TIMEOUT), TEST_URL],
                            capture_output=True, text=True, timeout=TIMEOUT + 5)
-        dt = int((time.time() - t0) * 1000)
-        return idx, line, r.stdout.strip() in ("200", "204", "301", "302"), dt
+        parts = r.stdout.strip().split()
+        code = parts[0] if parts else ""
+        dt = int(float(parts[1]) * 1000) if len(parts) > 1 else 0
+        return idx, line, code in ("200", "204", "301", "302"), dt
     except Exception:
         return idx, line, False, 0
     finally:
@@ -225,10 +283,14 @@ def filter_alive(lines):
     alive = []
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         futs = {ex.submit(test_one, (i, l)): i for i, l in enumerate(lines)}
+        done = 0
         for fut in as_completed(futs):
             idx, line, ok, ms = fut.result()
+            done += 1
             if ok:
                 alive.append((ms, line))
+            if done % 200 == 0 or done == len(lines):
+                print(f"已测 {done}/{len(lines)}，活着 {len(alive)} 个", flush=True)
     alive.sort(key=lambda x: x[0])
     return alive
 

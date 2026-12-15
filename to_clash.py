@@ -100,12 +100,55 @@ def parse_trojan(url):
         if g("host"): p["ws-opts"]["headers"] = {"Host": g("host")}
     return p if p["server"] and p["password"] else None
 
+def parse_hysteria2(url):
+    pr = urllib.parse.urlparse(url)
+    q = urllib.parse.parse_qs(pr.query)
+    g = lambda k, d="": q.get(k, [d])[0]
+    p = {"type": "hysteria2", "server": pr.hostname, "port": pr.port or 443,
+         "password": urllib.parse.unquote(pr.username or ""), "udp": True,
+         "sni": g("sni", g("peer", pr.hostname or "")),
+         "skip-cert-verify": g("insecure", g("allowInsecure", "0")) in ("1", "true")}
+    if g("obfs"):
+        p["obfs"] = g("obfs")
+        p["obfs-password"] = g("obfs-password", g("obfs_password"))
+    if g("alpn"):
+        p["alpn"] = g("alpn").split(",")
+    return p if p["server"] and p["password"] else None
+
+def parse_tuic(url):
+    pr = urllib.parse.urlparse(url)
+    q = urllib.parse.parse_qs(pr.query)
+    g = lambda k, d="": q.get(k, [d])[0]
+    p = {"type": "tuic", "server": pr.hostname, "port": pr.port or 443,
+         "uuid": urllib.parse.unquote(pr.username or ""),
+         "password": urllib.parse.unquote(pr.password or ""), "udp": True,
+         "sni": g("sni", pr.hostname or ""),
+         "skip-cert-verify": g("allow_insecure", g("insecure", "0")) in ("1", "true"),
+         "congestion-controller": g("congestion_control", g("congestion-controller", "bbr")),
+         "udp-relay-mode": g("udp_relay_mode", "native")}
+    if g("alpn"):
+        p["alpn"] = g("alpn").split(",")
+    return p if p["server"] and p["uuid"] else None
+
+def parse_anytls(url):
+    pr = urllib.parse.urlparse(url)
+    q = urllib.parse.parse_qs(pr.query)
+    g = lambda k, d="": q.get(k, [d])[0]
+    p = {"type": "anytls", "server": pr.hostname, "port": pr.port or 443,
+         "password": urllib.parse.unquote(pr.username or ""), "udp": True,
+         "sni": g("sni", pr.hostname or ""),
+         "skip-cert-verify": g("insecure", g("allowInsecure", "0")) in ("1", "true")}
+    return p if p["server"] and p["password"] else None
+
 def parse(line):
     line = line.strip()
     if line.startswith("ss://"): return parse_ss(line)
     if line.startswith("vmess://"): return parse_vmess(line)
     if line.startswith("vless://"): return parse_vless(line)
     if line.startswith("trojan://"): return parse_trojan(line)
+    if line.startswith(("hysteria2://", "hy2://")): return parse_hysteria2(line)
+    if line.startswith("tuic://"): return parse_tuic(line)
+    if line.startswith("anytls://"): return parse_anytls(line)
     return None
 
 def convert_lines(lines, dst):
