@@ -1,6 +1,6 @@
 # 每天免费节点 - Clash 订阅转换版
-# 更新时间: 2026-12-06 08:33 UTC
-# 节点数量: 257 个 (原始 257 个, 跳过 0 个)
+# 更新时间: 2026-12-16 01:51 UTC
+# 节点数量: 400 个 (原始 400 个, 跳过 0 个)
 # 来源: https://github.com/liu0615j/free-nodes-daily
 # 用法: Shadowrocket 里 + -> Subscribe, 粘贴这个文件的链接即可
 port: 7890
@@ -11,1584 +11,972 @@ log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
 - type: ss
-  server: 38.22.17.129
+  server: 142.214.215.218
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-38.22.17.129-0169
-- type: ss
-  server: 38.22.17.219
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸 美国 | USA
+- type: vmess
+  server: 167.88.62.69
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  name: 🇺🇸US-38.22.17.219-0224
-- type: ss
-  server: 38.121.43.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.121.43.225-0168
-- type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.121.43.231-0175
-- type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  name: 🇺🇸US-173.244.56.6-0171
-- type: ss
-  server: 167.88.63.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-167.88.63.99-0176
-- type: ss
-  server: 172.111.36.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-172.111.36.123-0172
-- type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  name: 🇺🇸US-173.244.56.9-0177
-- type: ss
-  server: 38.121.43.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.121.43.18-0189
-- type: ss
-  server: 38.91.107.188
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.91.107.188-0207
-- type: ss
-  server: 216.106.178.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-216.106.178.169-0178
-- type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  udp: true
-  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.cloudflare.com
+  servername: 167.88.62.69
   skip-cert-verify: true
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  name: United States/Redondo Beach [GH:MatinGhanbari/v2ray-conf]
+  name: node-2
 - type: ss
-  server: 95.215.201.18
+  server: 92.113.194.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-95.215.201.18-0210
+  name: '🇺🇸 美国 | USA #13'
 - type: ss
   server: 45.86.51.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-45.86.51.18-0163
+  name: Rose | 🇺🇸 US | SS | 276
 - type: ss
-  server: 193.151.160.18
+  server: 92.113.194.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-193.151.160.18-0167
-- type: ss
-  server: 193.151.160.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-193.151.160.9-0166
-- type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.128.66.32-0201
-- type: ss
-  server: 23.150.152.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-23.150.152.38-0225
-- type: ss
-  server: 162.251.62.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-162.251.62.31-0229
-- type: ss
-  server: 172.111.38.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-172.111.38.72-0232
-- type: ss
-  server: 38.91.100.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-38.91.100.39-0230
+  name: 🇺🇸 美国 | USA-2
 - type: ss
   server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-185.230.230.18-0162
+  name: Rose | 🇺🇸 US | SS | 260
+- type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 259
+- type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-185.230.230.18-0121
+- type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 50
+- type: ss
+  server: 38.22.17.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 310
+- type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 248
+- type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 302
+- type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 540
 - type: ss
   server: 67.220.73.247
   port: 443
   cipher: chacha20-ietf-poly1305
   password: DGjtV63aPW3E
   udp: true
-  name: United States/Chicago [TG]
+  name: Rose | 🇺🇸 US | SS | 59
 - type: ss
-  server: 169.197.142.68
+  server: 185.215.132.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-169.197.142.68-0170
-- type: vless
-  server: 192.255.149.219
-  port: 443
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  name: United States [TG]
+  name: Rose | 🇺🇸 US | SS | 236
 - type: ss
-  server: 193.151.163.18
+  server: 216.106.178.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-193.151.163.18-0164
+  name: Rose | 🇺🇸 US | SS | 268
+- type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 277
+- type: ss
+  server: 38.22.17.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 542
+- type: ss
+  server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 303
+- type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 307
+- type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 308
+- type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 270
+- type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-38.121.43.18-0182
+- type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-45.86.51.18-0119
 - type: ss
   server: 138.197.89.234
   port: 28960
   cipher: chacha20-ietf-poly1305
   password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
-  name: 🇺🇸US-138.197.89.234-0566
+  name: Rose | 🇺🇸 US | SS | 60
 - type: ss
-  server: 198.98.53.130
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-  name: 🇺🇸US-198.98.53.130-0291
-- type: ss
-  server: 15.204.247.244
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-  name: United States/Reston [GH:SoliSpirit/v2ray-configs]
-- type: ss
-  server: 15.204.247.244
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-  name: 🇺🇸US-15.204.247.244-0267
-- type: vless
-  server: 144.34.171.49
-  port: 443
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-  udp: true
-  network: ws
-  tls: true
-  servername: vpn.pokertool.site
-  skip-cert-verify: true
-  fingerprint: random
-  ws-opts:
-    path: /ws-70a22f9c78d4cfa9
-    headers:
-      Host: vpn.pokertool.site
-  name: United States/Los Angeles [TG]
-- type: ss
-  server: 15.204.246.132
-  port: 7307
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-  udp: true
-  name: 🇺🇸US-15.204.246.132-0271
-- type: vless
-  server: 154.40.137.87
-  port: 443
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  name: 🇺🇸_美国 (34)
-- type: ss
-  server: 149.40.57.133
+  server: 38.121.43.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-149.40.57.133-0245
-- type: vless
-  server: 38.125.120.177
-  port: 443
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  name: 🇺🇸_美国 (33)
+  name: Rose | 🇺🇸 US | SS | 271
 - type: ss
-  server: 149.40.57.134
+  server: 167.88.63.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-149.40.57.134-0193
-- type: vless
-  server: 185.95.231.156
-  port: 443
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  name: Rose | 🇺🇸 US | SS | 309
+- type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
   udp: true
-  flow: xtls-rprx-vision
+  name: Rose | 🇺🇸 US | SS | 222
+- type: vmess
+  server: 38.86.135.210
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
   network: tcp
   tls: true
-  servername: www.apple.com
+  servername: 38.86.135.210
   skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  name: Israel/Ashdod [GH:SoliSpirit/v2ray-configs]
-- type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-149.40.57.138-0182
-- type: ss
-  server: 51.222.136.236
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-  name: 🇨🇦CA-51.222.136.236-0266
-- type: ss
-  server: 84.20.27.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸US-84.20.27.183-0165
-- type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  name: Canada/Toronto [GH:SoliSpirit/v2ray-configs]
-- type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: yahoo.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  name: Germany [GH:SoliSpirit/v2ray-configs]
-- type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: yahoo.com
-  skip-cert-verify: true
-  fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  name: 'Germany [GH:youfoundamin/V2rayCollec] #2'
-- type: vless
-  server: 23.227.38.171
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇨🇦_加拿大 (2)
-- type: ss
-  server: 15.204.233.41
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-  name: 🇺🇸US-15.204.233.41-0269
+  name: node-29
 - type: ss
   server: 15.204.246.108
   port: 8881
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
   udp: true
-  name: 🇺🇸US-15.204.246.108-0272
+  name: Rose | 🇺🇸 US | SS | 284
 - type: ss
-  server: 198.244.202.215
+  server: 172.111.38.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇬🇧GB-198.244.202.215-0244
+  name: Rose | 🇺🇸 US | SS | 257
 - type: ss
-  server: 198.244.201.129
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 283
+- type: ss
+  server: 172.111.38.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇬🇧GB-198.244.201.129-0255
-- type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇦🇪AE-151.241.19.36-0173
-- type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧GB-185.176.206.9-0174
-- type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧GB-142.202.51.22-0240
-- type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇦🇪AE-151.241.19.29-0180
+  name: 🇺🇸US-172.111.38.72-0212
 - type: vless
-  server: 169.40.42.202
+  server: 5.161.29.23
   port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: yahoo.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  name: 'Germany [GH:SoliSpirit/v2ray-configs] #2'
-- type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: yahoo.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  name: Germany [GH:youfoundamin/V2rayCollec]
-- type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧GB-38.114.120.221-0248
-- type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.62-0259
-- type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.162-0251
-- type: ss
-  server: 82.38.31.217
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.217-0190
-- type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  name: 🇩🇪_德国 (10)
-- type: ss
-  server: 82.38.31.206
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.206-0213
-- type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.219-0287
-- type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.213-0186
-- type: ss
-  server: 47.91.74.232
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  name: Germany/Frankfurt am Main [TG]
-- type: ss
-  server: 82.38.31.178
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.178-0326
-- type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱NL-193.29.139.147-0228
-- type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.205-0183
-- type: ss
-  server: 82.38.31.214
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.214-0219
-- type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.66-0252
-- type: ss
-  server: 82.38.31.47
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.47-0261
-- type: ss
-  server: 82.38.31.187
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.187-0204
-- type: ss
-  server: 82.38.31.184
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.184-0205
-- type: ss
-  server: 82.38.31.61
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.61-0256
-- type: ss
-  server: 82.38.31.165
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: United Kingdom [GH:barry-far/V2ray-config]
-- type: ss
-  server: 193.29.139.168
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-  name: 🇳🇱NL-193.29.139.168-0185
-- type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.190-0217
-- type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-167.17.64.27-0250
-- type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.179-0215
-- type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-167.17.64.22-0235
-- type: ss
-  server: 82.38.31.35
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.35-0258
-- type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.194-0191
-- type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-172.99.189.142-0236
-- type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-167.17.64.175-0260
-- type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.46-0253
-- type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.203-0187
-- type: ss
-  server: 82.38.31.218
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.218-0277
-- type: ss
-  server: 82.38.31.48
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.48-0257
-- type: ss
-  server: 82.38.31.199
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.199-0292
-- type: ss
-  server: 82.38.31.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.212-0179
-- type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.210-0206
-- type: ss
-  server: 193.29.139.235
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: The Netherlands [GH:barry-far/V2ray-config]
-- type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 'United Kingdom [GH:barry-far/V2ray-config] #2'
-- type: ss
-  server: 193.29.139.198
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱NL-193.29.139.198-0192
-- type: ss
-  server: 193.29.139.223
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱NL-193.29.139.223-0216
-- type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.207-0223
-- type: ss
-  server: 178.83.185.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-178.83.185.156-0254
-- type: ss
-  server: 82.38.31.186
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.186-0188
-- type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.192-0226
-- type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.176-0280
-- type: ss
-  server: 82.38.31.216
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.216-0203
-- type: ss
-  server: 82.38.31.202
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.202-0214
-- type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.181-0222
-- type: ss
-  server: 82.38.31.189
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.189-0221
-- type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-23.162.152.22-0234
-- type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇬🇧GB-82.38.31.49-0249
-- type: ss
-  server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.208-0199
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (7)
-- type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.90-0220
-- type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (4)
-- type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.18-0198
-- type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (3)
-- type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.36-0212
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.45-0196
-- type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (6)
-- type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (9)
-- type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.99-0211
-- type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷FR-38.109.228.110-0243
-- type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (8)
-- type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (11)
-- type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.54-0200
-- type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇦UA-185.164.175.81-0184
-- type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.63-0195
-- type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇭CH-186.190.215.251-0227
-- type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.81-0202
-- type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.27-0208
-- type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (10)
-- type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (2)
-- type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹IT-202.50.253.72-0209
-- type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-  name: 🇦🇹AT-152.53.1.57-0274
-- type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇭CH-79.127.184.104-0283
-- type: ss
-  server: 89.127.4.161
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  udp: true
-  name: 🇩🇪_德国 (27)
-- type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.191-0233
-- type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.193-0231
-- type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹_意大利 (5)
-- type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧GB-82.110.60.9-0218
-- type: ss
-  server: 94.156.250.148
-  port: 7001
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-  udp: true
-  name: 🇬🇧GB-94.156.250.148-0333
-- type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇸🇪SE-138.199.55.243-0241
-- type: vless
-  server: 23.175.24.78
-  port: 443
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  name: 🇯🇵_日本 (18)
-- type: ss
-  server: 103.115.18.88
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0B3jjobcauNj7T9MQvjvls
-  udp: true
-  name: 🇯🇵_日本 (19)
-- type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-  name: node-139
-- type: vless
-  server: 38.207.136.179
-  port: 443
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  name: 🇯🇵_日本 (17)
-- type: vless
-  server: 169.40.42.168
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: yahoo.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  name: 'Germany [GH:SoliSpirit/v2ray-configs] #3'
-- type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  name: 🇯🇵_日本 (16)
-- type: vless
-  server: 104.224.47.81
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: crops-video.download
+  servername: www.python.org
   skip-cert-verify: true
   fingerprint: firefox
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  name: 🇩🇪_德国 (29)
-- type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  name: United
+- type: hysteria2
+  server: sync.lvregina.top
+  port: 34433
+  password: ZdckBHkteo9SFxcbcz7dVPw1
   udp: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-  name: node-144
+  sni: sync.lvregina.top
+  skip-cert-verify: true
+  name: '@OutlineReleasedKey #3'
 - type: vless
-  server: 151.241.173.112
+  server: 47.253.226.114
   port: 443
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.apple.com
+  servername: www.cloudflare.com
   skip-cert-verify: true
-  fingerprint: safari
   reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  name: 🇩🇪_德国 (26)
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+  name: United-2
 - type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-  name: Switzerland/Zurich [GH:barry-far/V2ray-config]
-- type: ss
-  server: 51.222.141.125
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-  name: 🇨🇦CA-51.222.141.125-0273
-- type: ss
-  server: 149.88.106.73
+  server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇸🇬SG-149.88.106.73-0238
+  name: 🇺🇸US-193.151.163.18-0118
 - type: ss
-  server: 149.88.107.74
+  server: 38.91.100.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇸🇬SG-149.88.107.74-0197
-- type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-  name: 🇷🇺RU-130.49.189.158-0296
+  name: Rose | 🇺🇸 US | SS | 313
 - type: vless
-  server: 38.213.228.141
+  server: 162.159.152.205
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
   udp: true
   network: ws
   tls: true
-  servername: eeeccc.ttttlefjljl.xyz
+  servername: vless2-8vx.pages.dev
+  skip-cert-verify: true
+  fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+  name: US | 104.28.167.1 | a_1070 | https://t.me/danhiil
+- type: vless
+  server: 104.17.3.81
+  port: 443
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  udp: true
+  network: ws
+  tls: true
+  servername: nautica-cff.kloningstrife002.workers.dev
   skip-cert-verify: true
   ws-opts:
-    path: /images
+    path: /129.150.36.188-53435
     headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇲🇽_墨西哥
+      Host: nautica-cff.kloningstrife002.workers.dev
+  name: SG | 2603:c024:450d:a6ee:6510:a76c:b5f3:2687 | [OpenRay] 🌐XX-825 | https://t.me/danhiil
 - type: ss
-  server: 149.88.107.47
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 75
+- type: ss
+  server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇸🇬SG-149.88.107.47-0239
+  name: Rose | 🇺🇸 US | SS | 262
+- type: ss
+  server: 109.104.152.88
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸 美国 | USA #6'
+- type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 143
+- type: ss
+  server: 23.150.152.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 312
+- type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸 美国 | USA #1'
+- type: vmess
+  server: 216.122.186.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-47
+- type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+  name: 🇺🇸US-15.204.247.244-0234
+- type: ss
+  server: 67.220.70.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸 美国 | USA #4'
+- type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-149.40.57.138-0179
+- type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: CA | 192.99.151.230 | [OpenRay] 🇨🇦CA-158 | https://t.me/danhiil
+- type: vmess
+  server: 216.122.186.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-52
+- type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 253
+- type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-216.106.178.169-0193
+- type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 252
+- type: ss
+  server: 15.204.247.206
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 293
+- type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-149.40.57.133-0203
+- type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 544
+- type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 291
+- type: ss
+  server: 38.143.66.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 272
+- type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: US | 149.40.57.133 | https://t.me/danhiil
+- type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+  name: 🇸🇬[www.v2nodes.com] vless-SG-5...
+- type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+  name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+- type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 288
+- type: vless
+  server: 142.214.215.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-3
+- type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 215
+- type: ss
+  server: 176.116.32.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA-4
+- type: vless
+  server: 104.16.243.122
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  tls: true
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  skip-cert-verify: true
+  fingerprint: safari
+  ws-opts:
+    path: /
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  name: US | 104.28.166.201 | [OpenRay] 🌐XX-609 | https://t.me/danhiil
+- type: vless
+  server: 104.18.35.41
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  tls: true
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  skip-cert-verify: true
+  fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  name: US | 104.28.167.13 | [OpenRay] 🌐XX-1517 | https://t.me/danhiil
+- type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 226
+- type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 304
+- type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 261
+- type: ss
+  server: 169.197.142.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 306
+- type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 61
+- type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 231
+- type: ss
+  server: 38.91.107.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 274
+- type: vless
+  server: 66.70.179.198
+  port: 2053
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.google.com
+  skip-cert-verify: true
+  fingerprint: firefox
+  reality-opts:
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
+  name: Canada
+- type: vmess
+  server: 157.254.251.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 157.254.251.17
+  skip-cert-verify: true
+  name: node-78
+- type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  name: 🇺🇸US-173.244.56.6-0172
+- type: vless
+  server: 104.21.77.142
+  port: 2096
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  udp: true
+  network: ws
+  tls: true
+  servername: courses.mftplus.qzz.io
+  skip-cert-verify: true
+  fingerprint: edge
+  ws-opts:
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: courses.mftplus.qzz.io
+  name: DE | 2a0b:4142:8dc::2 | [OpenRay] 🌐XX-767 | https://t.me/danhiil
+- type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /LOGZPldfDGZEtuMh?ed=2560
+    headers:
+      Host: worker3.cipek2755.workers.dev
+  name: 美国+CloudFlare节点
+- type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 68
+- type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 237
+- type: vless
+  server: 8.35.211.98
+  port: 2053
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  network: ws
+  tls: true
+  servername: d39333476.pages.dev
+  skip-cert-verify: true
+  ws-opts:
+    path: /post/zh
+    headers:
+      Host: d39333476.pages.dev
+  name: US | 104.28.164.153 | [OpenRay] 🌐XX-1946 | https://t.me/danhiil
+- type: vless
+  server: 8.35.211.73
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  network: ws
+  tls: true
+  servername: d39333476.pages.dev
+  skip-cert-verify: true
+  fingerprint: chrome
+  ws-opts:
+    path: /resource
+    headers:
+      Host: d39333476.pages.dev
+  name: 美国 (6)
+- type: vmess
+  server: 64.50.179.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 64.50.179.17
+  skip-cert-verify: true
+  name: node-86
 - type: ss
   server: 137.184.89.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸US-137.184.89.151-0262
-- type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇸🇬SG-149.88.106.74-0237
-- type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇭CH-23.166.88.127-0263
-- type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-  name: 🇯🇵JP-168.138.205.100-0270
-- type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇬🇧GB-82.38.31.180-0181
-- type: vless
-  server: 94.185.83.38
-  port: 443
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: key-master-saver.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  name: 🇸🇪_瑞典 (7)
-- type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  skip-cert-verify: true
-  fingerprint: firefox
-  name: 🇸🇨_塞舌尔 (11)
-- type: ss
-  server: 194.87.41.228
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
-  udp: true
-  name: 🇸🇬_新加坡 (9)
-- type: vless
-  server: 94.185.83.38
-  port: 443
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: key-master-saver.com
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  name: 🇸🇪_瑞典 (3)
-- type: vless
-  server: 172.86.105.183
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇺🇸_美国 (21)
+  name: Rose | 🇺🇸 US | SS | 223
 - type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-88
+- type: ss
+  server: 176.116.34.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA-5
+- type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 144
+- type: vless
+  server: 23.238.110.6
+  port: 443
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: apple.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  name: US | 23.238.110.6 | ⚡09 | ⚡Telegram = | https://t.me/danhiil
+- type: vless
+  server: epam.com
+  port: 443
+  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
+  udp: true
   network: ws
+  tls: true
+  servername: wallweb-4r0.pages.dev
+  skip-cert-verify: true
+  fingerprint: chrome
   ws-opts:
-    path: /cctv13.m3u8
+    path: /
     headers:
-      Host: kr02.a0a.xyz
-  name: node-163
+      Host: wallweb-4r0.pages.dev
+  name: 美国+CloudFlare节点-2
 - type: vless
-  server: 94.185.83.38
+  server: 23.238.110.6
   port: 443
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: key-master-saver.com
+  servername: apple.com
   skip-cert-verify: true
   fingerprint: chrome
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  name: 🇸🇪_瑞典 (2)
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  name: United-3
+- type: ss
+  server: 66.163.125.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1971
+- type: vmess
+  server: 176.116.32.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 176.116.32.17
+  skip-cert-verify: true
+  name: node-95
+- type: ss
+  server: 38.91.107.57
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 275
 - type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  server: 45.43.206.160
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: api-v1-6b10251e.vmagnum.win
+  servername: cloudflare.com
   skip-cert-verify: true
-  name: 🇸🇨_塞舌尔 (10)
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-6
 - type: vless
-  server: 176.114.83.147
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 104.19.147.178
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
-  network: tcp
+  network: ws
   tls: true
-  servername: okaqyrrjjtgvihuows.fcloudservices.site
-  skip-cert-verify: true
-  name: 🇷🇺_俄罗斯 (12)
-- type: vless
-  server: 176.114.83.145
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  network: tcp
-  tls: true
-  servername: pahocvqbxnqezrxqgy.fcloudservices.site
-  skip-cert-verify: true
-  name: 🇷🇺_俄罗斯 (13)
-- type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-  name: 🇨🇦CA-51.222.12.127-0343
-- type: ss
-  server: 84.247.155.196
-  port: 80
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-  name: 🇯🇵JP-84.247.155.196-0286
-- type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-  name: 🇯🇵JP-168.138.205.100-0275
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
+  servername: mohammadhoseini4532.pages.dev
   skip-cert-verify: true
   fingerprint: chrome
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  name: 🇸🇨_塞舌尔 (8)
-- type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  name: 🇬🇧GB-141.98.101.182-0300
-- type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-  name: 🇪🇸ES-108.181.121.170-0247
-- type: ss
-  server: leviko-fr5455.shopingggg.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-  name: France/Paris [GH:SoliSpirit/v2ray-configs]
+  ws-opts:
+    path: /
+    headers:
+      Host: mohammadhoseini4532.pages.dev
+  name: 美国+CloudFlare节点-3
 - type: vless
-  server: 163.128.98.104
+  server: 172.67.247.113
   port: 443
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  uuid: 9921b176-e013-4b66-adc3-a6bc33c3ab7d
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
+  network: ws
   tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  name: 🇸🇬_新加坡 (7)
-- type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  name: 🇬🇧GB-141.98.101.181-0297
-- type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
+  servername: cdn-edge-334a28-gw.build-svc-987d46.workers.dev
   skip-cert-verify: true
   fingerprint: firefox
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  name: 🇸🇨_塞舌尔 (21)
-- type: vless
-  server: 66.90.116.78
-  port: 443
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  fingerprint: safari
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  name: 🇸🇬_新加坡 (8)
+  ws-opts:
+    path: /8a3c663fe6311479
+    headers:
+      Host: cdn-edge-334a28-gw.build-svc-987d46.workers.dev
+  name: DE | 2605:e440:1::1:bd | a_0850 | https://t.me/danhiil
 - type: ss
   server: 15.204.247.124
   port: 2375
   cipher: aes-256-gcm
   password: faBAoD54k87UJG7
   udp: true
-  name: 🇺🇸US-15.204.247.124-0278
+  name: Rose | 🇺🇸 US | SS | 281
 - type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  server: 64.50.179.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 6b128932-v4.cervantes.org.uk
+  servername: cloudflare.com
   skip-cert-verify: true
-  fingerprint: edge
-  name: 🇰🇿_哈萨克斯坦
-- type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  network: tcp
-  name: 🇺🇸US-157.254.38.210-2467
-- type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  udp: true
-  name: 🇦🇪_阿拉伯联合酋长国 (16)
-- type: ss
-  server: 212.193.6.205
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qXOkXQ1RuWoCcruQEaeJ9u
-  udp: true
-  name: 🇨🇦_加拿大 (4)
-- type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  network: tcp
-  name: 🇺🇸_美国 (35)
-- type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: true
-  fingerprint: firefox
+  fingerprint: random
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  name: 🇸🇨_塞舌尔 (7)
-- type: vless
-  server: 138.2.44.32
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-7
+- type: ss
+  server: 169.197.140.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 256
+- type: ss
+  server: 108.181.9.202
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 543
+- type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸US-193.151.160.18-0122
+- type: vless
+  server: cdn.664667.xyz
+  port: 443
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
   udp: true
   network: ws
   tls: true
-  servername: eeeccc.tkgogocsgo.top
+  servername: baoke.664667.xyz
   skip-cert-verify: true
   ws-opts:
-    path: /images
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=fp=chrome
     headers:
-      Host: eeeccc.tkgogocsgo.top
-  name: 🇯🇵_日本 (6)
-- type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-  name: 🇿🇦ZA-102.37.156.224-0265
-- type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-  name: 🇯🇵JP-84.247.155.196-0289
+      Host: baoke.664667.xyz
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
 - type: vmess
-  server: 204.12.225.226
+  server: 23.157.40.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 23.157.40.85
+  skip-cert-verify: true
+  name: node-106
+- type: ss
+  server: 51.222.200.165
+  port: 5000
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1972
+- type: vmess
+  server: 23.157.40.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-108
+- type: vmess
+  server: 169.197.141.159
   port: 443
   uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
@@ -1602,1154 +990,2752 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-  name: node-189
-- type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  name: node-109
+- type: vless
+  server: 172.64.144.240
+  port: 443
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
   udp: true
-  name: 🇿🇦ZA-102.133.165.160-0264
+  network: ws
+  tls: true
+  servername: pmpmppm.pages.dev
+  skip-cert-verify: true
+  fingerprint: chrome
+  ws-opts:
+    path: /?ed=2048fp=chromefp=chrome
+    headers:
+      Host: pmpmppm.pages.dev
+  name: US | 104.28.167.165 | [OpenRay] 🌐XX-1878 | https://t.me/danhiil
+- type: vless
+  server: 172.67.74.90
+  port: 443
+  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
+  udp: true
+  network: ws
+  tls: true
+  servername: cvhpyn.pages.dev
+  skip-cert-verify: true
+  ws-opts:
+    path: /fp=chromefp=chrome
+    headers:
+      Host: cvhpyn.pages.dev
+  name: US | 104.28.158.251 | [OpenRay] 🌐XX-128 | https://t.me/danhiil
+- type: ss
+  server: 169.150.221.193
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA-8
+- type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 299
+- type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 63
+- type: ss
+  server: 51.222.136.236
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
+- type: ss
+  server: 188.208.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸 美国 | USA #3'
+- type: ss
+  server: 185.116.172.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA-9
+- type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
+  udp: true
+  network: ws
+  tls: true
+  servername: zaintest.vuclip.com.r3xxe.eu.cc
+  skip-cert-verify: true
+  ws-opts:
+    path: /us-gllc
+    headers:
+      Host: zaintest.vuclip.com.r3xxe.eu.cc
+  name: 巴西圣保罗+CloudFlare节点
+- type: vless
+  server: 104.16.242.124
+  port: 8443
+  uuid: 4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b
+  udp: true
+  network: ws
+  tls: true
+  servername: worker3.paneger955.workers.dev
+  skip-cert-verify: true
+  ws-opts:
+    path: /fp=firefox
+    headers:
+      Host: worker3.paneger955.workers.dev
+  name: US | 104.28.167.163 | a_0307 | https://t.me/danhiil
+- type: vmess
+  server: 188.208.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 188.208.51.15
+  skip-cert-verify: true
+  name: node-120
+- type: vless
+  server: 38.91.106.247
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: US | 38.91.106.247 | [OpenRay] 🇺🇸US-821 | https://t.me/danhiil
+- type: ss
+  server: 84.20.27.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 300
+- type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  network: tcp
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+- type: vmess
+  server: 185.116.172.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 185.116.172.17
+  skip-cert-verify: true
+  name: node-124
+- type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
+- type: vmess
+  server: 67.220.74.86
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 67.220.74.86
+  skip-cert-verify: true
+  name: node-126
+- type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1614...
+- type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
+  udp: true
+  sni: 179.254.94.184
+  skip-cert-verify: true
+  name: '@VPsave'
+- type: ss
+  server: 79.137.99.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇫🇷 FR | SS | 279
+- type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
+- type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+- type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 297
+- type: ss
+  server: 82.38.31.39
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 558
+- type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+- type: ss
+  server: 82.38.31.219
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 116
+- type: ss
+  server: 82.38.31.187
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 90
+- type: ss
+  server: 82.38.31.178
+  port: 8080
+  cipher: chacha20-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 296
+- type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 65
+- type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 136
+- type: ss
+  server: 82.38.31.49
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 317
+- type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 114
+- type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1400...
+- type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+- type: ss
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 101
+- type: ss
+  server: 82.38.31.192
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 94
+- type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 95
+- type: ss
+  server: 82.38.31.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 124
+- type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: NL | 193.29.139.239 | 🇳🇱 | https://t.me/danhiil
+- type: ss
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 135
+- type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+- type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1394...
+- type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 82
+- type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #9'
+- type: ss
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 117
+- type: ss
+  server: 82.38.31.178
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1451...
+- type: ss
+  server: 51.44.165.46
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 38
+- type: ss
+  server: 82.38.31.208
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 107
+- type: ss
+  server: 82.38.31.211
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 109
+- type: ss
+  server: 3.252.189.28
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 561
+- type: vless
+  server: 179.254.94.184
+  port: 443
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  name: United-4
+- type: ss
+  server: 193.29.139.147
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 77
+- type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 130
+- type: ss
+  server: 63.34.20.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 1746
+- type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 108
+- type: ss
+  server: 82.38.31.39
+  port: 8080
+  cipher: chacha20-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 6379
+- type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1602...
+- type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+- type: ss
+  server: 54.247.227.7
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 3903
+- type: ss
+  server: 82.38.31.182
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: NL | 193.29.139.251 | https://t.me/danhiil
+- type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #3'
+- type: ss
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 298
+- type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 316
+- type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 83
+- type: ss
+  server: 82.38.31.183
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 86
+- type: ss
+  server: 82.38.31.79
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 2356
+- type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🏳[www.v2nodes.com] ss-
 - type: ss
   server: 141.98.101.179
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-  name: 🇬🇧GB-141.98.101.179-0299
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  name: 🇸🇨_塞舌尔 (13)
-- type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  skip-cert-verify: true
-  fingerprint: firefox
-  name: 🇸🇨_塞舌尔 (22)
-- type: vless
-  server: 167.148.6.161
-  port: 2083
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.tkgogocsgo.top
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-  name: 🇯🇵_日本
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  name: 🇸🇨_塞舌尔 (16)
+  name: 🇬🇧[www.v2nodes.com] ss-GB-7957...
 - type: ss
-  server: 23.230.52.119
-  port: 42878
+  server: 82.38.31.186
+  port: 8080
   cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: 🇺🇸US-23.230.52.119-0301
-- type: vless
-  server: 196.242.10.64
-  port: 443
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  network: grpc
-  tls: true
-  servername: 00a70eg.il1.safetunn.shop
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
-    short-id: 93dc5bd3c245edc3
-  grpc-opts:
-    grpc-service-name: 6b8f273de0a8
-  name: 🇸🇨_塞舌尔 (27)
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: grpc
-  tls: true
-  servername: 3eee18g.es7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM
-    short-id: bcdf2f17d7371e1c
-  grpc-opts:
-    grpc-service-name: 014330a0bc49
-  name: 🇸🇨_塞舌尔 (14)
-- type: vless
-  server: 194.147.173.117
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  network: ws
-  tls: true
-  servername: uk1.connectsuite.org
-  skip-cert-verify: true
-  fingerprint: chrome
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-  name: 🇨🇭_瑞士
-- type: vless
-  server: 54.116.249.102
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇰🇷_韩国 (2)
-- type: vless
-  server: 13.115.139.162
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇯🇵_日本 (2)
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  name: 🇸🇨_塞舌尔 (20)
-- type: vless
-  server: 207.148.127.157
-  port: 8443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: 33333.bpjp2027.top
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: 33333.bpjp2027.top
-  name: 🇸🇬_新加坡 (6)
-- type: vless
-  server: 93.77.191.33
-  port: 8559
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.apache.org
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q
-    short-id: '56744993'
-  name: 🇷🇺_俄罗斯 (16)
-- type: vless
-  server: 160.251.142.20
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇯🇵_日本 (7)
-- type: vless
-  server: 72.56.99.67
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇳🇱_荷兰 (6)
-- type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: db66aft.ch1.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  name: 🇩🇪_德国 (33)
+  name: Rose | 🇳🇱 NL | SS | 89
 - type: ss
-  server: 211.233.33.228
-  port: 8388
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
+- type: ss
+  server: 158.173.196.73
+  port: 19999
   cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇰🇷KR-211.233.33.228-0302
-- type: vless
-  server: 152.53.156.63
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: '🇲🇩 摩尔多瓦 | MDA #1'
+- type: ss
+  server: 193.29.139.223
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇩🇪_德国 (22)
-- type: vless
-  server: 43.174.192.1
+  name: Rose | 🇳🇱 NL | SS | 79
+- type: ss
+  server: 141.98.101.178
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇸🇬_新加坡 (2)
+  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
 - type: vless
-  server: v5p.sabermusic.ir
+  server: 5.34.178.120
   port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  udp: true
-  network: tcp
-  tls: true
-  servername: v5p.sabermusic.ir
-  skip-cert-verify: true
-  name: 🇮🇷_伊朗 (2)
-- type: vless
-  server: 94.228.222.89
-  port: 443
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: key-master-saver.com
+  servername: www.cloudflare.com
   skip-cert-verify: true
   fingerprint: chrome
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  name: 🇳🇱_荷兰 (9)
-- type: vless
-  server: 108.158.198.2
-  port: 443
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  udp: true
-  network: ws
-  tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  skip-cert-verify: true
-  fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-  name: 每天更新，请加电报群防止失联
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  name: US | 2a05:9405:8000::2d9 | 👑 🇺🇸 | https://t.me/danhiil
 - type: ss
-  server: 47.254.149.216
+  server: 193.29.139.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 66
+- type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
+- type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 93
+- type: ss
+  server: 82.38.31.204
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 103
+- type: ss
+  server: 54.217.18.186
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 42
+- type: ss
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 48
+- type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 87
+- type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 125
+- type: ss
+  server: 193.29.139.235
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: The
+- type: ss
+  server: 82.38.31.195
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 97
+- type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 115
+- type: ss
+  server: 82.38.31.66
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 132
+- type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 4379
+- type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 92
+- type: ss
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 131
+- type: ss
+  server: 3.79.231.35
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  name: 🇩🇪_德国 (11)
-- type: vless
-  server: 153.56.231.249
-  port: 443
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  network: grpc
-  tls: true
-  servername: b1fca7g.pl11.hopnode.icu
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  grpc-opts:
-    grpc-service-name: 9de69a52a650
-  name: 🇩🇪_德国 (32)
-- type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  network: ws
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: true
-  fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-  name: 🇺🇸_美国 (24)
-- type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  name: 🇸🇨_塞舌尔 (5)
-- type: vless
-  server: 103.219.194.151
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇭🇰_香港 (4)
-- type: vless
-  server: 152.67.210.234
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇰🇷_韩国 (6)
-- type: vless
-  server: 213.111.148.137
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇺🇦_乌克兰
-- type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  name: 🇸🇨_塞舌尔 (4)
-- type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  name: 🇸🇨_塞舌尔 (3)
-- type: vless
-  server: 157.228.172.171
-  port: 8443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.tkgogocsgo.top
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-  name: 🇦🇪_阿拉伯联合酋长国 (15)
-- type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  name: 🇸🇨_塞舌尔 (9)
-- type: vless
-  server: 70.34.214.205
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  network: ws
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /images
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-  name: 🇸🇪_瑞典 (6)
-- type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇩🇪_德国 (25)
-- type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt1.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇳🇱_荷兰 (10)
-- type: vless
-  server: a7dc6bg.pl2.safetunn.shop
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a7dc6bg.pl2.safetunn.shop
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: 2e09998233273745
-  name: 🇨🇾_塞浦路斯 (6)
-- type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-  name: 🇭🇰HK-213.176.92.148-0295
-- type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  udp: true
-  network: ws
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  skip-cert-verify: true
-  ws-opts:
-    path: /c54a815e676d9acc
-    headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
-  name: 🇮🇳_印度 (3)
-- type: vless
-  server: a7dc6bg.pl7.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a7dc6bg.pl7.nodegate.club
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: 2e09998233273745
-  name: 🇨🇾_塞浦路斯
-- type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt1.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇳🇱_荷兰 (8)
-- type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  network: ws
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: true
-  fingerprint: chrome
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-  name: 🇮🇳_印度 (2)
-- type: vless
-  server: 666c5ax.pl2.safetunn.shop
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: 666c5ax.pl2.safetunn.shop
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
-    short-id: 46ec3354b646c793
-  name: 🇨🇾_塞浦路斯 (5)
-- type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇨🇾_塞浦路斯 (7)
-- type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  network: ws
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: true
-  fingerprint: chrome
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-  name: 🇮🇳_印度
-- type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  network: ws
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: true
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-  name: 🇮🇳_印度 (4)
-- type: vless
-  server: a8083et.de21.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a8083et.de21.nodegate.club
-  skip-cert-verify: true
-  fingerprint: ios
-  reality-opts:
-    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
-    short-id: 39496c3904d5ab31
-  name: 🇹🇷_土耳其 (4)
-- type: vless
-  server: 89.40.0.183
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇱🇹_立陶宛 (4)
-- type: vless
-  server: 45.88.161.6
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: e60764t.pl2.safetunn.shop
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: e28362d4f89cc20d
-  name: 🇨🇾_塞浦路斯 (3)
-- type: vless
-  server: a7dc6bg.pl7.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a7dc6bg.pl7.nodegate.club
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: 2e09998233273745
-  name: 🇨🇾_塞浦路斯 (2)
+  name: Rose | 🇩🇪 DE | SS | 3922
 - type: ss
   server: 213.176.16.147
   port: 1080
   cipher: chacha20-ietf-poly1305
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   udp: true
-  name: 🇳🇱_荷兰 (11)
+  name: Rose | 🇳🇱 NL | SS | 118
 - type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  server: 82.38.31.181
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: 🇺🇸US-15.204.247.206-0294
+  name: '🏳[www.v2nodes.com] ss- #10'
+- type: ss
+  server: 82.38.31.176
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 80
+- type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 96
+- type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇫🇷 FR | SS | 255
+- type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 新西兰+V2CROSS.COM
+- type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #1'
+- type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇪🇬 埃及 | EGY #1'
+- type: ss
+  server: 54.247.223.133
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 41
+- type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #11'
+- type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 91
+- type: ss
+  server: 82.38.31.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 98
+- type: ss
+  server: 193.29.139.235
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 123
+- type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 305
+- type: ss
+  server: 193.29.139.132
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 559
+- type: ss
+  server: 193.29.139.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
+- type: ss
+  server: 15.237.187.247
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 5771
+- type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #2'
+- type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (2)
+- type: ss
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 32
+- type: ss
+  server: 216.172.144.199
+  port: 40643
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 3919
+- type: ss
+  server: 67.220.74.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA-10
+- type: ss
+  server: 80.253.251.2
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 119
+- type: ss
+  server: 82.38.31.165
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 127
+- type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇮🇹IT_1|1022KB/s
+- type: ss
+  server: 54.77.72.192
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 43
+- type: ss
+  server: 82.38.31.215
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 112
+- type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
 - type: vless
-  server: 196.196.149.13
-  port: 25661
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  network: tcp
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+- type: ss
+  server: 82.38.31.200
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 99
+- type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
+- type: ss
+  server: 82.38.31.205
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 104
+- type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇭 CH | SS | 278
+- type: ss
+  server: 54.246.13.192
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 557
+- type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+- type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #12'
+- type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (9)
+- type: ss
+  server: 13.39.158.181
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 34
+- type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇭 瑞士 | CHE
+- type: vless
+  server: 142.214.215.218
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: drive-spain.peregrine-sub.net
+  servername: adfstat.yandex.ru
   skip-cert-verify: true
-  fingerprint: firefox
+  fingerprint: random
   reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
-  name: 🇸🇨_塞舌尔 (25)
-- type: vless
-  server: 89.40.0.183
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇱🇹_立陶宛 (2)
-- type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt1.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇳🇱_荷兰 (7)
-- type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  name: 🇸🇨_塞舌尔 (26)
-- type: vless
-  server: 89.40.0.183
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 🇱🇹_立陶宛
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-11
 - type: ss
-  server: 51.222.155.113
-  port: 5601
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-  name: 🇨🇦CA-51.222.155.113-0514
-- type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: tcp
-  tls: true
-  servername: db66aft.ch1.h1clayd.click
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  name: 🇩🇪_德国 (18)
-- type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  network: tcp
-  tls: true
-  servername: make-academy.ru
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  name: 🇷🇺_俄罗斯 (14)
-- type: vless
-  server: a8083et.de21.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a8083et.de21.nodegate.club
-  skip-cert-verify: true
-  fingerprint: ios
-  reality-opts:
-    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
-    short-id: 39496c3904d5ab31
-  name: 🇹🇷_土耳其
+  name: Rose | 🇳🇱 NL | SS | 315
 - type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-  name: 🇨🇦CA-51.79.85.185-0293
-- type: vless
-  server: 43.170.8.95
+  server: 13.40.154.145
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 5770
+- type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+- type: ss
+  server: 82.38.31.185
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 88
+- type: vless
+  server: 104.16.250.97
+  port: 2087
+  uuid: 50414e45-4c5f-5a45-5553-e5e81d100220
   udp: true
   network: ws
   tls: true
-  servername: jp3.yohototo.top
+  servername: g6zw28emu0as.pages.dev
   skip-cert-verify: true
-  fingerprint: unsafe
+  fingerprint: chrome
   ws-opts:
-    path: /tyxyws
+    path: /stream/PANEL_ZEUS/e5e81d100220
     headers:
-      Host: jp3.yohototo.top
-  name: 🇸🇬_新加坡
+      Host: g6zw28emu0as.pages.dev
+  name: US | 104.28.166.203 | [OpenRay] 🌐XX-722 | https://t.me/danhiil
+- type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+- type: ss
+  server: 3.250.11.235
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+  name: DE | 163.123.193.5 | ProxyRift 1673 | https://t.me/danhiil
 - type: ss
   server: 57.129.113.16
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
   udp: true
-  name: 🇩🇪DE-57.129.113.16-0323
-- type: vless
-  server: fcfb68g.nl28.nodegate.club
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+- type: ss
+  server: 184.174.69.147
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
   udp: true
-  network: grpc
-  tls: true
-  servername: fcfb68g.nl28.nodegate.club
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: _3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs
-    short-id: 69168c6957418f5a
-  grpc-opts:
-    grpc-service-name: 8cafe89a2a70
-  name: 🇫🇮_芬兰 (4)
-- type: vless
-  server: e89a95t.es4.nodegate.club
+  name: Rose | 🇺🇸 US | SS | 3925
+- type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+- type: ss
+  server: 13.38.54.58
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 33
+- type: ss
+  server: 13.38.46.30
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: Rose | 🇩🇪 DE | SS | 36
+- type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
+- type: ss
+  server: 47.245.54.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 149
+- type: ss
+  server: 8.216.17.86
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 189
+- type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+- type: ss
+  server: 8.211.132.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 173
+- type: ss
+  server: 23.166.88.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇭 CH | SS | 269
+- type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+- type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (8)
+- type: ss
+  server: 8.209.221.183
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 162
+- type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 178
+- type: ss
+  server: 8.216.15.46
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 182
+- type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 198
+- type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+- type: ss
+  server: 8.211.154.126
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 174
+- type: ss
+  server: 8.209.197.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 552
+- type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+- type: ss
+  server: 8.209.236.164
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 165
+- type: ss
+  server: 8.211.129.80
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 170
+- type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+  name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+- type: ss
+  server: 47.91.2.13
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 158
+- type: ss
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 183
+- type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 186
+- type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 206
+- type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+- type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #5'
+- type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+- type: ss
+  server: 47.245.42.226
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 148
+- type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 164
+- type: ss
+  server: 8.216.1.127
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 177
+- type: ss
+  server: 8.216.19.169
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 195
+- type: ss
+  server: 8.216.9.142
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 207
+- type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇮🇹 IT | SS | 266
+- type: ss
+  server: 8.216.4.158
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 545
+- type: ss
+  server: 8.209.249.205
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 550
+- type: ss
+  server: 47.74.27.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 551
+- type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
+- type: ss
+  server: 8.216.7.48
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 203
+- type: ss
+  server: 8.216.8.0
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 3920
+- type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+- type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+- type: ss
+  server: 47.91.15.111
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 156
+- type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 169
+- type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 185
+- type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 204
+- type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 172
+- type: ss
+  server: 8.211.128.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 553
+- type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 555
+- type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+- type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (10)
+- type: ss
+  server: 8.216.18.173
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 193
+- type: ss
+  server: 8.216.5.230
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 548
+- type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: 'JP | 8.216.9.154 | 🇯🇵 Join+Telegram: 🇯🇵 | https://t.me/danhiil'
+- type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 190
+- type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇮🇹 IT | SS | 264
+- type: vless
+  server: 172.67.163.209
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+  name: US | 104.28.164.213 | [OpenRay] 🌐XX-1403 | https://t.me/danhiil
+- type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: JP | 8.216.14.94 | 🇯🇵 | https://t.me/danhiil
+- type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇦🇹[www.v2nodes.com] ss-AT-1595...
+- type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+- type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇸🇪 瑞典 | SWE #1'
+- type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 546
+- type: ss
+  server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 549
+- type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #8'
+- type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+- type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇿 捷克 | CZE #1'
+- type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇮🇹 意大利 | ITA
+- type: ss
+  server: 47.74.49.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 155
+- type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇫🇷 FR | SS | 258
+- type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇦🇹 AT | SS | 280
+- type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: HR | 82.47.142.131 | 🇭🇷[openproxylist.com] ss-HR | https://t.me/danhiil
+- type: ss
+  server: 38.91.107.188
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 249
+- type: ss
+  server: 184.174.69.147
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1975
+- type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹 意大利 | ITA #2'
+- type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (4)
+- type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (7)
+- type: ss
+  server: 64.188.98.2
+  port: 8444
+  cipher: 2022-blake3-aes-256-gcm
+  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 46
+- type: ss
+  server: 47.245.32.129
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 146
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇮🇹 IT | SS | 263
+- type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇮🇹IT-202.50.253.18-0159
+- type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (3)
+- type: ss
+  server: 47.91.31.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  name: Rose | 🇯🇵 JP | SS | 160
+- type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇮🇹 IT | SS | 267
+- type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (6)
+- type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 新西兰+V2CROSS.COM-2
+- type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   network: tcp
   tls: true
-  servername: e89a95t.es4.nodegate.club
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-337
+- type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利 (5)
+- type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
+- type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+- type: ss
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
+- type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 161.123.241.15
+  skip-cert-verify: true
+  name: node-342
+- type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+  name: 🇳🇱NL-108.181.124.226-0125
+- type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1597...
+- type: vless
+  server: 47.77.239.41
+  port: 443
+  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 47.77.239.41
+  skip-cert-verify: true
+  fingerprint: chrome
+  name: '🏳[www.v2nodes.com] vless- #11'
+- type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 195.86.42.144
+  skip-cert-verify: true
+  name: node-346
+- type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 158.173.196.72
+  skip-cert-verify: true
+  name: node-347
+- type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  name: '🇸🇬[www.v2nodes.com] vless-SG-5... #1'
+- type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 186.241.190.8
+  skip-cert-verify: true
+  name: node-349
+- type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-350
+- type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-351
+- type: vless
+  server: 79.182.70.232
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  network: tcp
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  name: NL | 147.45.50.220 | 12 | https://t.me/danhiil
+- type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
+- type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 87.82.206.15
+  skip-cert-verify: true
+  name: node-354
+- type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+  name: Rose | 🇫🇷 FR | SS | 55
+- type: vless
+  server: 186.241.190.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: TJ | 186.241.190.135 | TJ 🇹🇯 | DE90F9 | https://t.me/danhiil
+- type: vless
+  server: 152.233.5.178
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-12
+- type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+- type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 87.82.206.17
+  skip-cert-verify: true
+  name: node-359
+- type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-360
+- type: vless
+  server: 163.172.213.174
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: SC-TheNetherlands2.09vpn.com
+  name: '🏳[www.v2nodes.com] vless- #7'
+- type: vless
+  server: 80.173.69.130
+  port: 8443
+  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.google.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE
+    short-id: a294e6ef57920b32
+  name: NL | 80.173.68.237 | MTMVPN-707 | https://t.me/danhiil
+- type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: api-v2.adhara.gripe
+  skip-cert-verify: true
+  fingerprint: firefox
+  name: '🏳[www.v2nodes.com] vless- #5'
+- type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-364
+- type: vless
+  server: kejeci.hagrid-connected.com
+  port: 443
+  uuid: 954f7311-ebff-411e-ac47-188ad1f7e3cb
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: kejeci.hagrid-connected.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  name: NL | 45.137.203.226 | https://t.me/danhiil
+- type: vless
+  server: node-uk.connectsuite.org
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  udp: true
+  network: tcp
+  tls: true
+  servername: node-uk.connectsuite.org
+  skip-cert-verify: true
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #4'
+- type: ss
+  server: 163.8.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇯🇵 日本 | JPN
+- type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+- type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  udp: true
+  name: Rose | 🇷🇺 RU | SS | 72
+- type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+  name: Rose | 🇨🇭 CH | SS | 121
+- type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  network: tcp
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+  fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+- type: vless
+  server: 187.55.160.179
+  port: 443
+  uuid: 35f3139f-2921-4cf3-8f8d-eee004cbfb94
+  udp: true
+  network: grpc
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 美国 (26)
+- type: ss
+  server: lists.damnsanket.link
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1974
+- type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  udp: true
+  name: Rose | 🇷🇺 RU | SS | 1380
+- type: ss
+  server: 161.123.241.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇬🇧 英国 | GBR #2'
+- type: vless
+  server: 188.166.109.59
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇳🇱 荷兰 | NLD
+- type: vless
+  server: 187.55.160.179
+  port: 443
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  udp: true
+  network: grpc
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: true
+  fingerprint: qq
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 🇫🇮[www.v2nodes.com] vless-FI-1...
+- type: vless
+  server: 187.55.160.179
+  port: 443
+  uuid: 64823d63-d6d6-4d49-8e21-980bf0a029e1
+  udp: true
+  network: grpc
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: true
+  fingerprint: qq
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 美国 (11)
+- type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-379
+- type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+  name: node-380
+- type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+  name: node-381
+- type: vless
+  server: 31.59.159.29
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: plk.milas.click
   skip-cert-verify: true
   fingerprint: firefox
   reality-opts:
-    public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
-    short-id: 8723d5f85a95359d
-  name: 🇸🇨_塞舌尔
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  name: PL | 31.59.159.66 | [OpenRay] 🇦🇪AE-12 | https://t.me/danhiil
+- type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+  skip-cert-verify: false
+  name: The-2
+- type: vless
+  server: 187.55.160.179
+  port: 443
+  uuid: 7ea64823-220c-470d-80f4-ee157299e41f
+  udp: true
+  network: grpc
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+  name: 美国 (12)
+- type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 136.176.200.6
+  skip-cert-verify: true
+  name: node-385
+- type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 45.159.13.8
+  skip-cert-verify: true
+  name: node-386
+- type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+  skip-cert-verify: false
+  name: Rose | 🇳🇱 NL | HYSTERIA2 | 615
+- type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+  name: ES | 108.181.70.65 | ES 🇪🇸 | 8BAF64 | https://t.me/danhiil
+- type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
+  name: Rose | 🇷🇺 RU | SS | 56
+- type: vless
+  server: 57.129.130.57
+  port: 52014
+  uuid: 609b0d70-e2d0-4a48-95b1-02754e9b249a
+  udp: true
+  network: ws
+  tls: true
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  skip-cert-verify: true
+  fingerprint: firefox
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  name: GB | 104.28.165.189 | [OpenRay] 🇬🇧GB-41 | https://t.me/danhiil
+- type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+  skip-cert-verify: false
+  name: برای اتصال دائمی جوین شو🦠 Tele...
+- type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+  name: Rose | 🇳🇱 NL | SS | 49
+- type: ss
+  server: lists.damnsanket.link
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 4378
+- type: ss
+  server: 149.22.83.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇦🇷 阿根廷 | ARG #1'
+- type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+  udp: true
+  name: Rose | 🇷🇺 RU | SS | 74
+- type: vless
+  server: 94.159.98.82
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 94.159.98.82
+  skip-cert-verify: true
+  fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+- type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: e9cc2et.se-p1.hopnode.icu
+  skip-cert-verify: true
+  fingerprint: firefox
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  name: 🇸🇪 瑞典 | SWE
+- type: ss
+  server: 51.222.155.113
+  port: 5601
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
+- type: hysteria2
+  server: 146.103.102.187
+  port: 443
+  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+  udp: true
+  sni: docs.blog-forme.ru
+  skip-cert-verify: false
+  name: Rose | 🇳🇱 NL | HYSTERIA2 | 3344
+- type: vless
+  server: 57.129.130.10
+  port: 52014
+  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
+  udp: true
+  network: ws
+  tls: true
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  skip-cert-verify: true
+  fingerprint: firefox
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  name: GB | 104.28.154.106 | [OpenRay] 🇬🇧GB-44 | https://t.me/danhiil
 proxy-groups:
 - name: PROXY
   type: select
   proxies: &id001
-  - 🇺🇸US-38.22.17.129-0169
-  - 🇺🇸US-38.22.17.219-0224
-  - 🇺🇸US-38.121.43.225-0168
-  - 🇺🇸US-38.121.43.231-0175
-  - 🇺🇸US-173.244.56.6-0171
-  - 🇺🇸US-167.88.63.99-0176
-  - 🇺🇸US-172.111.36.123-0172
-  - 🇺🇸US-173.244.56.9-0177
-  - 🇺🇸US-38.121.43.18-0189
-  - 🇺🇸US-38.91.107.188-0207
-  - 🇺🇸US-216.106.178.169-0178
-  - United States/Redondo Beach [GH:MatinGhanbari/v2ray-conf]
-  - 🇺🇸US-95.215.201.18-0210
-  - 🇺🇸US-45.86.51.18-0163
-  - 🇺🇸US-193.151.160.18-0167
-  - 🇺🇸US-193.151.160.9-0166
-  - 🇺🇸US-38.128.66.32-0201
-  - 🇺🇸US-23.150.152.38-0225
-  - 🇺🇸US-162.251.62.31-0229
-  - 🇺🇸US-172.111.38.72-0232
-  - 🇺🇸US-38.91.100.39-0230
-  - 🇺🇸US-185.230.230.18-0162
-  - United States/Chicago [TG]
-  - 🇺🇸US-169.197.142.68-0170
-  - United States [TG]
-  - 🇺🇸US-193.151.163.18-0164
-  - 🇺🇸US-138.197.89.234-0566
-  - 🇺🇸US-198.98.53.130-0291
-  - United States/Reston [GH:SoliSpirit/v2ray-configs]
-  - 🇺🇸US-15.204.247.244-0267
-  - United States/Los Angeles [TG]
-  - 🇺🇸US-15.204.246.132-0271
-  - 🇺🇸_美国 (34)
-  - 🇺🇸US-149.40.57.133-0245
-  - 🇺🇸_美国 (33)
-  - 🇺🇸US-149.40.57.134-0193
-  - Israel/Ashdod [GH:SoliSpirit/v2ray-configs]
-  - 🇺🇸US-149.40.57.138-0182
-  - 🇨🇦CA-51.222.136.236-0266
-  - 🇺🇸US-84.20.27.183-0165
-  - Canada/Toronto [GH:SoliSpirit/v2ray-configs]
-  - Germany [GH:SoliSpirit/v2ray-configs]
-  - 'Germany [GH:youfoundamin/V2rayCollec] #2'
-  - 🇨🇦_加拿大 (2)
-  - 🇺🇸US-15.204.233.41-0269
-  - 🇺🇸US-15.204.246.108-0272
-  - 🇬🇧GB-198.244.202.215-0244
-  - 🇬🇧GB-198.244.201.129-0255
-  - 🇦🇪AE-151.241.19.36-0173
-  - 🇬🇧GB-185.176.206.9-0174
-  - 🇬🇧GB-142.202.51.22-0240
-  - 🇦🇪AE-151.241.19.29-0180
-  - 'Germany [GH:SoliSpirit/v2ray-configs] #2'
-  - Germany [GH:youfoundamin/V2rayCollec]
-  - 🇬🇧GB-38.114.120.221-0248
-  - 🇬🇧GB-82.38.31.62-0259
-  - 🇬🇧GB-82.38.31.162-0251
-  - 🇬🇧GB-82.38.31.217-0190
-  - 🇩🇪_德国 (10)
-  - 🇬🇧GB-82.38.31.206-0213
-  - 🇬🇧GB-82.38.31.219-0287
-  - 🇬🇧GB-82.38.31.213-0186
-  - Germany/Frankfurt am Main [TG]
-  - 🇬🇧GB-82.38.31.178-0326
-  - 🇳🇱NL-193.29.139.147-0228
-  - 🇬🇧GB-82.38.31.205-0183
-  - 🇬🇧GB-82.38.31.214-0219
-  - 🇬🇧GB-82.38.31.66-0252
-  - 🇬🇧GB-82.38.31.47-0261
-  - 🇬🇧GB-82.38.31.187-0204
-  - 🇬🇧GB-82.38.31.184-0205
-  - 🇬🇧GB-82.38.31.61-0256
-  - United Kingdom [GH:barry-far/V2ray-config]
-  - 🇳🇱NL-193.29.139.168-0185
-  - 🇬🇧GB-82.38.31.190-0217
-  - 🇫🇷FR-167.17.64.27-0250
-  - 🇬🇧GB-82.38.31.179-0215
-  - 🇫🇷FR-167.17.64.22-0235
-  - 🇬🇧GB-82.38.31.35-0258
-  - 🇬🇧GB-82.38.31.194-0191
-  - 🇫🇷FR-172.99.189.142-0236
-  - 🇫🇷FR-167.17.64.175-0260
-  - 🇬🇧GB-82.38.31.46-0253
-  - 🇬🇧GB-82.38.31.203-0187
-  - 🇬🇧GB-82.38.31.218-0277
-  - 🇬🇧GB-82.38.31.48-0257
-  - 🇬🇧GB-82.38.31.199-0292
-  - 🇬🇧GB-82.38.31.212-0179
-  - 🇬🇧GB-82.38.31.210-0206
-  - The Netherlands [GH:barry-far/V2ray-config]
-  - 'United Kingdom [GH:barry-far/V2ray-config] #2'
-  - 🇳🇱NL-193.29.139.198-0192
-  - 🇳🇱NL-193.29.139.223-0216
-  - 🇬🇧GB-82.38.31.207-0223
-  - 🇬🇧GB-178.83.185.156-0254
-  - 🇬🇧GB-82.38.31.186-0188
-  - 🇬🇧GB-82.38.31.192-0226
-  - 🇬🇧GB-82.38.31.176-0280
-  - 🇬🇧GB-82.38.31.216-0203
-  - 🇬🇧GB-82.38.31.202-0214
-  - 🇬🇧GB-82.38.31.181-0222
-  - 🇬🇧GB-82.38.31.189-0221
-  - 🇫🇷FR-23.162.152.22-0234
-  - 🇬🇧GB-82.38.31.49-0249
-  - 🇬🇧GB-82.38.31.208-0199
-  - 🇮🇹_意大利 (7)
-  - 🇮🇹IT-202.50.253.90-0220
-  - 🇮🇹_意大利 (4)
-  - 🇮🇹IT-202.50.253.18-0198
-  - 🇮🇹_意大利 (3)
-  - 🇮🇹IT-202.50.253.36-0212
-  - 🇮🇹IT-202.50.253.45-0196
-  - 🇮🇹_意大利 (6)
-  - 🇮🇹_意大利 (9)
-  - 🇮🇹IT-202.50.253.99-0211
-  - 🇫🇷FR-38.109.228.110-0243
-  - 🇮🇹_意大利 (8)
-  - 🇮🇹_意大利 (11)
-  - 🇮🇹IT-202.50.253.54-0200
-  - 🇺🇦UA-185.164.175.81-0184
-  - 🇮🇹IT-202.50.253.63-0195
-  - 🇨🇭CH-186.190.215.251-0227
-  - 🇮🇹IT-202.50.253.81-0202
-  - 🇮🇹IT-202.50.253.27-0208
-  - 🇮🇹_意大利 (10)
-  - 🇮🇹_意大利 (2)
-  - 🇮🇹IT-202.50.253.72-0209
-  - 🇦🇹AT-152.53.1.57-0274
-  - 🇨🇭CH-79.127.184.104-0283
-  - 🇩🇪_德国 (27)
-  - 🇬🇧GB-82.38.31.191-0233
-  - 🇬🇧GB-82.38.31.193-0231
-  - 🇮🇹_意大利 (5)
-  - 🇬🇧GB-82.110.60.9-0218
-  - 🇬🇧GB-94.156.250.148-0333
-  - 🇸🇪SE-138.199.55.243-0241
-  - 🇯🇵_日本 (18)
-  - 🇯🇵_日本 (19)
-  - node-139
-  - 🇯🇵_日本 (17)
-  - 'Germany [GH:SoliSpirit/v2ray-configs] #3'
-  - 🇯🇵_日本 (16)
-  - 🇩🇪_德国 (29)
-  - node-144
-  - 🇩🇪_德国 (26)
-  - Switzerland/Zurich [GH:barry-far/V2ray-config]
-  - 🇨🇦CA-51.222.141.125-0273
-  - 🇸🇬SG-149.88.106.73-0238
-  - 🇸🇬SG-149.88.107.74-0197
-  - 🇷🇺RU-130.49.189.158-0296
-  - 🇲🇽_墨西哥
-  - 🇸🇬SG-149.88.107.47-0239
-  - 🇺🇸US-137.184.89.151-0262
-  - 🇸🇬SG-149.88.106.74-0237
-  - 🇨🇭CH-23.166.88.127-0263
-  - 🇯🇵JP-168.138.205.100-0270
-  - 🇬🇧GB-82.38.31.180-0181
-  - 🇸🇪_瑞典 (7)
-  - 🇸🇨_塞舌尔 (11)
-  - 🇸🇬_新加坡 (9)
-  - 🇸🇪_瑞典 (3)
-  - 🇺🇸_美国 (21)
-  - node-163
-  - 🇸🇪_瑞典 (2)
-  - 🇸🇨_塞舌尔 (10)
-  - 🇷🇺_俄罗斯 (12)
-  - 🇷🇺_俄罗斯 (13)
-  - 🇨🇦CA-51.222.12.127-0343
-  - 🇯🇵JP-84.247.155.196-0286
-  - 🇯🇵JP-168.138.205.100-0275
-  - 🇸🇨_塞舌尔 (8)
-  - 🇬🇧GB-141.98.101.182-0300
-  - 🇪🇸ES-108.181.121.170-0247
-  - France/Paris [GH:SoliSpirit/v2ray-configs]
-  - 🇸🇬_新加坡 (7)
-  - 🇬🇧GB-141.98.101.181-0297
-  - 🇸🇨_塞舌尔 (21)
-  - 🇸🇬_新加坡 (8)
-  - 🇺🇸US-15.204.247.124-0278
-  - 🇰🇿_哈萨克斯坦
-  - 🇺🇸US-157.254.38.210-2467
-  - 🇦🇪_阿拉伯联合酋长国 (16)
-  - 🇨🇦_加拿大 (4)
-  - 🇺🇸_美国 (35)
-  - 🇸🇨_塞舌尔 (7)
-  - 🇯🇵_日本 (6)
-  - 🇿🇦ZA-102.37.156.224-0265
-  - 🇯🇵JP-84.247.155.196-0289
-  - node-189
-  - 🇿🇦ZA-102.133.165.160-0264
-  - 🇬🇧GB-141.98.101.179-0299
-  - 🇸🇨_塞舌尔 (13)
-  - 🇸🇨_塞舌尔 (22)
-  - 🇯🇵_日本
-  - 🇸🇨_塞舌尔 (16)
-  - 🇺🇸US-23.230.52.119-0301
-  - 🇸🇨_塞舌尔 (27)
-  - 🇸🇨_塞舌尔 (14)
-  - 🇨🇭_瑞士
-  - 🇰🇷_韩国 (2)
-  - 🇯🇵_日本 (2)
-  - 🇸🇨_塞舌尔 (20)
-  - 🇸🇬_新加坡 (6)
-  - 🇷🇺_俄罗斯 (16)
-  - 🇯🇵_日本 (7)
-  - 🇳🇱_荷兰 (6)
-  - 🇩🇪_德国 (33)
-  - 🇰🇷KR-211.233.33.228-0302
-  - 🇩🇪_德国 (22)
-  - 🇸🇬_新加坡 (2)
-  - 🇮🇷_伊朗 (2)
-  - 🇳🇱_荷兰 (9)
-  - 每天更新，请加电报群防止失联
-  - 🇩🇪_德国 (11)
-  - 🇩🇪_德国 (32)
-  - 🇺🇸_美国 (24)
-  - 🇸🇨_塞舌尔 (5)
-  - 🇭🇰_香港 (4)
-  - 🇰🇷_韩国 (6)
-  - 🇺🇦_乌克兰
-  - 🇸🇨_塞舌尔 (4)
-  - 🇸🇨_塞舌尔 (3)
-  - 🇦🇪_阿拉伯联合酋长国 (15)
-  - 🇸🇨_塞舌尔 (9)
-  - 🇸🇪_瑞典 (6)
-  - 🇩🇪_德国 (25)
-  - 🇳🇱_荷兰 (10)
-  - 🇨🇾_塞浦路斯 (6)
-  - 🇭🇰HK-213.176.92.148-0295
-  - 🇮🇳_印度 (3)
-  - 🇨🇾_塞浦路斯
-  - 🇳🇱_荷兰 (8)
-  - 🇮🇳_印度 (2)
-  - 🇨🇾_塞浦路斯 (5)
-  - 🇨🇾_塞浦路斯 (7)
-  - 🇮🇳_印度
-  - 🇮🇳_印度 (4)
-  - 🇹🇷_土耳其 (4)
-  - 🇱🇹_立陶宛 (4)
-  - 🇨🇾_塞浦路斯 (3)
-  - 🇨🇾_塞浦路斯 (2)
-  - 🇳🇱_荷兰 (11)
-  - 🇺🇸US-15.204.247.206-0294
-  - 🇸🇨_塞舌尔 (25)
-  - 🇱🇹_立陶宛 (2)
-  - 🇳🇱_荷兰 (7)
-  - 🇸🇨_塞舌尔 (26)
-  - 🇱🇹_立陶宛
-  - 🇨🇦CA-51.222.155.113-0514
-  - 🇩🇪_德国 (18)
-  - 🇷🇺_俄罗斯 (14)
-  - 🇹🇷_土耳其
-  - 🇨🇦CA-51.79.85.185-0293
-  - 🇸🇬_新加坡
-  - 🇩🇪DE-57.129.113.16-0323
-  - 🇫🇮_芬兰 (4)
-  - 🇸🇨_塞舌尔
+  - 🇺🇸 美国 | USA
+  - node-2
+  - '🇺🇸 美国 | USA #13'
+  - Rose | 🇺🇸 US | SS | 276
+  - 🇺🇸 美国 | USA-2
+  - Rose | 🇺🇸 US | SS | 260
+  - Rose | 🇺🇸 US | SS | 259
+  - 🇺🇸US-185.230.230.18-0121
+  - Rose | 🇺🇸 US | SS | 50
+  - Rose | 🇺🇸 US | SS | 310
+  - Rose | 🇺🇸 US | SS | 248
+  - Rose | 🇺🇸 US | SS | 302
+  - Rose | 🇺🇸 US | SS | 540
+  - Rose | 🇺🇸 US | SS | 59
+  - Rose | 🇺🇸 US | SS | 236
+  - Rose | 🇺🇸 US | SS | 268
+  - Rose | 🇺🇸 US | SS | 277
+  - Rose | 🇺🇸 US | SS | 542
+  - Rose | 🇺🇸 US | SS | 303
+  - Rose | 🇺🇸 US | SS | 307
+  - Rose | 🇺🇸 US | SS | 308
+  - Rose | 🇺🇸 US | SS | 270
+  - 🇺🇸US-38.121.43.18-0182
+  - 🇺🇸US-45.86.51.18-0119
+  - Rose | 🇺🇸 US | SS | 60
+  - Rose | 🇺🇸 US | SS | 271
+  - Rose | 🇺🇸 US | SS | 309
+  - Rose | 🇺🇸 US | SS | 222
+  - node-29
+  - Rose | 🇺🇸 US | SS | 284
+  - Rose | 🇺🇸 US | SS | 257
+  - Rose | 🇺🇸 US | SS | 283
+  - 🇺🇸US-172.111.38.72-0212
+  - United
+  - '@OutlineReleasedKey #3'
+  - United-2
+  - 🇺🇸US-193.151.163.18-0118
+  - Rose | 🇺🇸 US | SS | 313
+  - US | 104.28.167.1 | a_1070 | https://t.me/danhiil
+  - SG | 2603:c024:450d:a6ee:6510:a76c:b5f3:2687 | [OpenRay] 🌐XX-825 | https://t.me/danhiil
+  - Rose | 🇺🇸 US | SS | 75
+  - Rose | 🇺🇸 US | SS | 262
+  - '🇺🇸 美国 | USA #6'
+  - Rose | 🇺🇸 US | SS | 143
+  - Rose | 🇺🇸 US | SS | 312
+  - '🇺🇸 美国 | USA #1'
+  - node-47
+  - 🇺🇸US-15.204.247.244-0234
+  - '🇺🇸 美国 | USA #4'
+  - 🇺🇸US-149.40.57.138-0179
+  - CA | 192.99.151.230 | [OpenRay] 🇨🇦CA-158 | https://t.me/danhiil
+  - node-52
+  - Rose | 🇺🇸 US | SS | 253
+  - 🇺🇸US-216.106.178.169-0193
+  - Rose | 🇺🇸 US | SS | 252
+  - Rose | 🇺🇸 US | SS | 293
+  - 🇺🇸US-149.40.57.133-0203
+  - Rose | 🇺🇸 US | SS | 544
+  - Rose | 🇺🇸 US | SS | 291
+  - Rose | 🇺🇸 US | SS | 272
+  - US | 149.40.57.133 | https://t.me/danhiil
+  - 🇸🇬[www.v2nodes.com] vless-SG-5...
+  - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+  - Rose | 🇺🇸 US | SS | 288
+  - 🇺🇸 美国 | USA-3
+  - Rose | 🇺🇸 US | SS | 215
+  - 🇺🇸 美国 | USA-4
+  - US | 104.28.166.201 | [OpenRay] 🌐XX-609 | https://t.me/danhiil
+  - US | 104.28.167.13 | [OpenRay] 🌐XX-1517 | https://t.me/danhiil
+  - Rose | 🇺🇸 US | SS | 226
+  - Rose | 🇺🇸 US | SS | 304
+  - Rose | 🇺🇸 US | SS | 261
+  - Rose | 🇺🇸 US | SS | 306
+  - Rose | 🇺🇸 US | SS | 61
+  - Rose | 🇺🇸 US | SS | 231
+  - Rose | 🇺🇸 US | SS | 274
+  - Canada
+  - node-78
+  - 🇺🇸US-173.244.56.6-0172
+  - DE | 2a0b:4142:8dc::2 | [OpenRay] 🌐XX-767 | https://t.me/danhiil
+  - 美国+CloudFlare节点
+  - Rose | 🇺🇸 US | SS | 68
+  - Rose | 🇺🇸 US | SS | 237
+  - US | 104.28.164.153 | [OpenRay] 🌐XX-1946 | https://t.me/danhiil
+  - 美国 (6)
+  - node-86
+  - Rose | 🇺🇸 US | SS | 223
+  - node-88
+  - 🇺🇸 美国 | USA-5
+  - Rose | 🇺🇸 US | SS | 144
+  - US | 23.238.110.6 | ⚡09 | ⚡Telegram = | https://t.me/danhiil
+  - 美国+CloudFlare节点-2
+  - United-3
+  - Rose | 🇺🇸 US | SS | 1971
+  - node-95
+  - Rose | 🇺🇸 US | SS | 275
+  - 🇺🇸 美国 | USA-6
+  - 美国+CloudFlare节点-3
+  - DE | 2605:e440:1::1:bd | a_0850 | https://t.me/danhiil
+  - Rose | 🇺🇸 US | SS | 281
+  - 🇺🇸 美国 | USA-7
+  - Rose | 🇺🇸 US | SS | 256
+  - Rose | 🇺🇸 US | SS | 543
+  - 🇺🇸US-193.151.160.18-0122
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  - node-106
+  - Rose | 🇨🇦 CA | SS | 1972
+  - node-108
+  - node-109
+  - US | 104.28.167.165 | [OpenRay] 🌐XX-1878 | https://t.me/danhiil
+  - US | 104.28.158.251 | [OpenRay] 🌐XX-128 | https://t.me/danhiil
+  - 🇺🇸 美国 | USA-8
+  - Rose | 🇨🇦 CA | SS | 299
+  - Rose | 🇨🇦 CA | SS | 63
+  - 🇨🇦[www.v2nodes.com] ss-CA-1557...
+  - '🇺🇸 美国 | USA #3'
+  - 🇺🇸 美国 | USA-9
+  - 巴西圣保罗+CloudFlare节点
+  - US | 104.28.167.163 | a_0307 | https://t.me/danhiil
+  - node-120
+  - US | 38.91.106.247 | [OpenRay] 🇺🇸US-821 | https://t.me/danhiil
+  - Rose | 🇺🇸 US | SS | 300
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  - node-124
+  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - node-126
+  - 🇳🇱[www.v2nodes.com] ss-NL-1614...
+  - '@VPsave'
+  - Rose | 🇫🇷 FR | SS | 279
+  - 🇬🇧[www.v2nodes.com] ss-GB-1615...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - Rose | 🇳🇱 NL | SS | 297
+  - Rose | 🇳🇱 NL | SS | 558
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - Rose | 🇳🇱 NL | SS | 116
+  - Rose | 🇳🇱 NL | SS | 90
+  - Rose | 🇳🇱 NL | SS | 296
+  - Rose | 🇳🇱 NL | SS | 65
+  - Rose | 🇳🇱 NL | SS | 136
+  - Rose | 🇳🇱 NL | SS | 317
+  - Rose | 🇳🇱 NL | SS | 114
+  - 🇳🇱[www.v2nodes.com] ss-NL-1400...
+  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  - Rose | 🇳🇱 NL | SS | 101
+  - Rose | 🇳🇱 NL | SS | 94
+  - Rose | 🇳🇱 NL | SS | 95
+  - Rose | 🇳🇱 NL | SS | 124
+  - NL | 193.29.139.239 | 🇳🇱 | https://t.me/danhiil
+  - Rose | 🇳🇱 NL | SS | 135
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - Rose | 🇳🇱 NL | SS | 82
+  - '🏳[www.v2nodes.com] ss- #9'
+  - Rose | 🇳🇱 NL | SS | 117
+  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - Rose | 🇩🇪 DE | SS | 38
+  - Rose | 🇳🇱 NL | SS | 107
+  - Rose | 🇳🇱 NL | SS | 109
+  - Rose | 🇩🇪 DE | SS | 561
+  - United-4
+  - Rose | 🇳🇱 NL | SS | 77
+  - Rose | 🇳🇱 NL | SS | 130
+  - Rose | 🇩🇪 DE | SS | 1746
+  - Rose | 🇳🇱 NL | SS | 108
+  - Rose | 🇳🇱 NL | SS | 6379
+  - 🇩🇪[www.v2nodes.com] ss-DE-1602...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - Rose | 🇩🇪 DE | SS | 3903
+  - NL | 193.29.139.251 | https://t.me/danhiil
+  - '🏳[www.v2nodes.com] ss- #3'
+  - Rose | 🇳🇱 NL | SS | 298
+  - Rose | 🇳🇱 NL | SS | 316
+  - Rose | 🇳🇱 NL | SS | 83
+  - Rose | 🇳🇱 NL | SS | 86
+  - Rose | 🇳🇱 NL | SS | 2356
+  - 🏳[www.v2nodes.com] ss-
+  - 🇬🇧[www.v2nodes.com] ss-GB-7957...
+  - Rose | 🇳🇱 NL | SS | 89
+  - 🇳🇱[www.v2nodes.com] ss-NL-1452...
+  - '🇲🇩 摩尔多瓦 | MDA #1'
+  - Rose | 🇳🇱 NL | SS | 79
+  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  - US | 2a05:9405:8000::2d9 | 👑 🇺🇸 | https://t.me/danhiil
+  - Rose | 🇳🇱 NL | SS | 66
+  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
+  - Rose | 🇳🇱 NL | SS | 93
+  - Rose | 🇳🇱 NL | SS | 103
+  - Rose | 🇩🇪 DE | SS | 42
+  - Rose | 🇳🇱 NL | SS | 48
+  - Rose | 🇳🇱 NL | SS | 87
+  - Rose | 🇳🇱 NL | SS | 125
+  - The
+  - Rose | 🇳🇱 NL | SS | 97
+  - Rose | 🇳🇱 NL | SS | 115
+  - Rose | 🇳🇱 NL | SS | 132
+  - Rose | 🇳🇱 NL | SS | 4379
+  - Rose | 🇳🇱 NL | SS | 92
+  - Rose | 🇳🇱 NL | SS | 131
+  - Rose | 🇩🇪 DE | SS | 3922
+  - Rose | 🇳🇱 NL | SS | 118
+  - '🏳[www.v2nodes.com] ss- #10'
+  - Rose | 🇳🇱 NL | SS | 80
+  - Rose | 🇳🇱 NL | SS | 96
+  - Rose | 🇫🇷 FR | SS | 255
+  - 新西兰+V2CROSS.COM
+  - '🏳[www.v2nodes.com] ss- #1'
+  - '🇪🇬 埃及 | EGY #1'
+  - Rose | 🇩🇪 DE | SS | 41
+  - '🏳[www.v2nodes.com] ss- #11'
+  - Rose | 🇳🇱 NL | SS | 91
+  - Rose | 🇳🇱 NL | SS | 98
+  - Rose | 🇳🇱 NL | SS | 123
+  - Rose | 🇳🇱 NL | SS | 305
+  - Rose | 🇳🇱 NL | SS | 559
+  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
+  - Rose | 🇩🇪 DE | SS | 5771
+  - '🏳[www.v2nodes.com] ss- #2'
+  - 意大利 (2)
+  - Rose | 🇳🇱 NL | SS | 32
+  - Rose | 🇺🇸 US | SS | 3919
+  - 🇺🇸 美国 | USA-10
+  - Rose | 🇩🇪 DE | SS | 119
+  - Rose | 🇳🇱 NL | SS | 127
+  - 🇮🇹IT_1|1022KB/s
+  - Rose | 🇩🇪 DE | SS | 43
+  - Rose | 🇳🇱 NL | SS | 112
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+  - Rose | 🇳🇱 NL | SS | 99
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  - Rose | 🇳🇱 NL | SS | 104
+  - Rose | 🇨🇭 CH | SS | 278
+  - Rose | 🇩🇪 DE | SS | 557
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - '🏳[www.v2nodes.com] ss- #12'
+  - 意大利 (9)
+  - Rose | 🇩🇪 DE | SS | 34
+  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸 美国 | USA-11
+  - Rose | 🇳🇱 NL | SS | 315
+  - Rose | 🇩🇪 DE | SS | 5770
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - Rose | 🇳🇱 NL | SS | 88
+  - US | 104.28.166.203 | [OpenRay] 🌐XX-722 | https://t.me/danhiil
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  - DE | 163.123.193.5 | ProxyRift 1673 | https://t.me/danhiil
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  - Rose | 🇺🇸 US | SS | 3925
+  - '🇹🇼 🇨🇳 台湾 | TWN #1'
+  - Rose | 🇩🇪 DE | SS | 33
+  - Rose | 🇩🇪 DE | SS | 36
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  - Rose | 🇯🇵 JP | SS | 149
+  - Rose | 🇯🇵 JP | SS | 189
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - Rose | 🇯🇵 JP | SS | 173
+  - Rose | 🇨🇭 CH | SS | 269
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - 意大利 (8)
+  - Rose | 🇯🇵 JP | SS | 162
+  - Rose | 🇯🇵 JP | SS | 178
+  - Rose | 🇯🇵 JP | SS | 182
+  - Rose | 🇯🇵 JP | SS | 198
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - Rose | 🇯🇵 JP | SS | 174
+  - Rose | 🇯🇵 JP | SS | 552
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  - Rose | 🇯🇵 JP | SS | 165
+  - Rose | 🇯🇵 JP | SS | 170
+  - 🇦🇹[www.v2nodes.com] ss-AT-1614...
+  - Rose | 🇯🇵 JP | SS | 158
+  - Rose | 🇯🇵 JP | SS | 183
+  - Rose | 🇯🇵 JP | SS | 186
+  - Rose | 🇯🇵 JP | SS | 206
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - '🏳[www.v2nodes.com] ss- #5'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - Rose | 🇯🇵 JP | SS | 148
+  - Rose | 🇯🇵 JP | SS | 164
+  - Rose | 🇯🇵 JP | SS | 177
+  - Rose | 🇯🇵 JP | SS | 195
+  - Rose | 🇯🇵 JP | SS | 207
+  - Rose | 🇮🇹 IT | SS | 266
+  - Rose | 🇯🇵 JP | SS | 545
+  - Rose | 🇯🇵 JP | SS | 550
+  - Rose | 🇯🇵 JP | SS | 551
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
+  - Rose | 🇯🇵 JP | SS | 203
+  - Rose | 🇯🇵 JP | SS | 3920
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - Rose | 🇯🇵 JP | SS | 156
+  - Rose | 🇯🇵 JP | SS | 169
+  - Rose | 🇯🇵 JP | SS | 185
+  - Rose | 🇯🇵 JP | SS | 204
+  - Rose | 🇯🇵 JP | SS | 172
+  - Rose | 🇯🇵 JP | SS | 553
+  - Rose | 🇯🇵 JP | SS | 555
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - 意大利 (10)
+  - Rose | 🇯🇵 JP | SS | 193
+  - Rose | 🇯🇵 JP | SS | 548
+  - 'JP | 8.216.9.154 | 🇯🇵 Join+Telegram: 🇯🇵 | https://t.me/danhiil'
+  - Rose | 🇯🇵 JP | SS | 190
+  - Rose | 🇮🇹 IT | SS | 264
+  - US | 104.28.164.213 | [OpenRay] 🌐XX-1403 | https://t.me/danhiil
+  - JP | 8.216.14.94 | 🇯🇵 | https://t.me/danhiil
+  - 🇦🇹[www.v2nodes.com] ss-AT-1595...
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - '🇸🇪 瑞典 | SWE #1'
+  - Rose | 🇯🇵 JP | SS | 546
+  - Rose | 🇯🇵 JP | SS | 549
+  - '🏳[www.v2nodes.com] ss- #8'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - '🇨🇿 捷克 | CZE #1'
+  - 🇮🇹 意大利 | ITA
+  - Rose | 🇯🇵 JP | SS | 155
+  - Rose | 🇫🇷 FR | SS | 258
+  - Rose | 🇦🇹 AT | SS | 280
+  - HR | 82.47.142.131 | 🇭🇷[openproxylist.com] ss-HR | https://t.me/danhiil
+  - Rose | 🇺🇸 US | SS | 249
+  - Rose | 🇺🇸 US | SS | 1975
+  - '🇮🇹 意大利 | ITA #2'
+  - 意大利 (4)
+  - 意大利 (7)
+  - Rose | 🇺🇸 US | SS | 46
+  - Rose | 🇯🇵 JP | SS | 146
+  - Rose | 🇮🇹 IT | SS | 263
+  - 意大利
+  - 🇮🇹IT-202.50.253.18-0159
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - 意大利 (3)
+  - Rose | 🇯🇵 JP | SS | 160
+  - Rose | 🇮🇹 IT | SS | 267
+  - 意大利 (6)
+  - 新西兰+V2CROSS.COM-2
+  - node-337
+  - 意大利 (5)
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - node-342
+  - 🇳🇱NL-108.181.124.226-0125
+  - 🇮🇹[www.v2nodes.com] ss-IT-1597...
+  - '🏳[www.v2nodes.com] vless- #11'
+  - node-346
+  - node-347
+  - '🇸🇬[www.v2nodes.com] vless-SG-5... #1'
+  - node-349
+  - node-350
+  - node-351
+  - NL | 147.45.50.220 | 12 | https://t.me/danhiil
+  - 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  - node-354
+  - Rose | 🇫🇷 FR | SS | 55
+  - TJ | 186.241.190.135 | TJ 🇹🇯 | DE90F9 | https://t.me/danhiil
+  - 🇺🇸 美国 | USA-12
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - node-359
+  - node-360
+  - '🏳[www.v2nodes.com] vless- #7'
+  - NL | 80.173.68.237 | MTMVPN-707 | https://t.me/danhiil
+  - '🏳[www.v2nodes.com] vless- #5'
+  - node-364
+  - NL | 45.137.203.226 | https://t.me/danhiil
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #4'
+  - 🇯🇵 日本 | JPN
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - Rose | 🇷🇺 RU | SS | 72
+  - Rose | 🇨🇭 CH | SS | 121
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+  - 美国 (26)
+  - Rose | 🇺🇸 US | SS | 1974
+  - Rose | 🇷🇺 RU | SS | 1380
+  - '🇬🇧 英国 | GBR #2'
+  - 🇳🇱 荷兰 | NLD
+  - 🇫🇮[www.v2nodes.com] vless-FI-1...
+  - 美国 (11)
+  - node-379
+  - node-380
+  - node-381
+  - PL | 31.59.159.66 | [OpenRay] 🇦🇪AE-12 | https://t.me/danhiil
+  - The-2
+  - 美国 (12)
+  - node-385
+  - node-386
+  - Rose | 🇳🇱 NL | HYSTERIA2 | 615
+  - ES | 108.181.70.65 | ES 🇪🇸 | 8BAF64 | https://t.me/danhiil
+  - Rose | 🇷🇺 RU | SS | 56
+  - GB | 104.28.165.189 | [OpenRay] 🇬🇧GB-41 | https://t.me/danhiil
+  - برای اتصال دائمی جوین شو🦠 Tele...
+  - Rose | 🇳🇱 NL | SS | 49
+  - Rose | 🇺🇸 US | SS | 4378
+  - '🇦🇷 阿根廷 | ARG #1'
+  - Rose | 🇷🇺 RU | SS | 74
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  - 🇸🇪 瑞典 | SWE
+  - 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  - Rose | 🇳🇱 NL | HYSTERIA2 | 3344
+  - GB | 104.28.154.106 | [OpenRay] 🇬🇧GB-44 | https://t.me/danhiil
 - name: 自动选择
   type: url-test
   proxies: *id001
