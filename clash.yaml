@@ -1,5 +1,5 @@
 # 每天免费节点 - Clash 订阅转换版
-# 更新时间: 2026-12-19 16:27 UTC
+# 更新时间: 2026-12-19 20:50 UTC
 # 节点数量: 400 个 (原始 400 个, 跳过 0 个)
 # 来源: https://github.com/liu0615j/free-nodes-daily
 # 用法: Shadowrocket 里 + -> Subscribe, 粘贴这个文件的链接即可
@@ -11,1015 +11,448 @@ log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
 - type: ss
-  server: 45.86.50.18
+  server: 172.111.38.143
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (2)
+  name: Rose | 🇺🇸 US | SS | 992
 - type: ss
-  server: 45.86.50.18
+  server: 23.154.136.42
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 469
+  name: Rose | 🇺🇸 US | SS | 1113
 - type: ss
-  server: 45.86.50.9
+  server: 67.220.95.38
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #8'
+  name: Rose | 🇺🇸 US | SS | 1310
 - type: ss
-  server: 188.208.51.18
+  server: 172.111.38.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 669
+  name: 🇺🇸_美国 (16)
 - type: ss
-  server: 45.86.50.9
+  server: 172.111.38.48
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国
+  name: 🇺🇸_美国 (48)
 - type: ss
-  server: 45.86.50.9
+  server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1258
+  name: Rose | 🇺🇸 US | SS | 494
 - type: ss
-  server: 15.204.109.149
+  server: 38.107.226.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (51)
+  name: Rose | 🇺🇸 US | SS | 1132
 - type: ss
-  server: 15.204.106.185
+  server: 23.154.136.113
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 639
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #10'
 - type: ss
-  server: 15.204.109.149
+  server: 142.202.49.108
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 706
+  name: Rose | 🇺🇸 US | SS | 846
 - type: ss
-  server: 15.204.106.165
+  server: 142.202.49.69
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 519
-- type: vless
-  server: 173.232.201.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (46)
-- type: ss
-  server: 38.143.66.204
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1177
-- type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 601
-- type: ss
-  server: 31.59.70.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1126
-- type: ss
-  server: 185.122.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1626...
-- type: ss
-  server: 176.116.34.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 712
-- type: ss
-  server: 176.116.34.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 655
-- type: ss
-  server: 169.150.221.193
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 950
-- type: ss
-  server: 185.242.5.122
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1052
-- type: ss
-  server: 45.89.173.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1260
-- type: ss
-  server: 79.110.53.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1327
-- type: ss
-  server: 79.110.53.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1328
-- type: ss
-  server: 82.102.30.34
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1344
-- type: ss
-  server: 82.102.30.62
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1345
-- type: ss
-  server: 82.102.31.122
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1347
-- type: ss
-  server: 176.116.34.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (3)
-- type: ss
-  server: 79.110.53.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (67)
-- type: ss
-  server: 31.59.70.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (73)
-- type: ss
-  server: 185.242.5.50
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1053
-- type: ss
-  server: 45.89.173.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1259
-- type: ss
-  server: 79.110.54.186
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1330
-- type: ss
-  server: 45.43.206.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 3078
-- type: ss
-  server: 79.110.53.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1326
-- type: ss
-  server: 91.219.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1377
-- type: ss
-  server: 79.110.53.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (23)
-- type: ss
-  server: 185.242.5.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1051
-- type: ss
-  server: 79.110.53.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1325
-- type: ss
-  server: 82.102.31.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1346
-- type: ss
-  server: 79.110.53.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (18)
-- type: ss
-  server: 79.110.54.186
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (66)
-- type: ss
-  server: 79.110.54.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1329
-- type: ss
-  server: 31.59.70.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 477
-- type: ss
-  server: 82.102.31.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1348
-- type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 904
-- type: ss
-  server: 176.126.192.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (4)
-- type: ss
-  server: 176.126.192.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 536
-- type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #6'
-- type: ss
-  server: 176.126.194.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (6)
-- type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (98)
-- type: ss
-  server: 176.126.194.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1021
-- type: ss
-  server: 176.126.194.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1020
-- type: vless
-  server: 176.116.34.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (30)
-- type: vless
-  server: 185.122.130.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧 英国 | GBR
-- type: vless
-  server: 185.122.130.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧 英国 | GBR-2
+  name: Rose | 🇺🇸 US | SS | 848
 - type: ss
-  server: 169.197.142.68
+  server: 172.111.38.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 974
+  name: Rose | 🇺🇸 US | SS | 991
 - type: ss
-  server: 45.86.49.9
+  server: 38.107.226.194
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 608
-- type: vless
-  server: 45.43.206.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (44)
-- type: vless
-  server: 45.43.206.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (40)
-- type: ss
-  server: 45.86.49.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 598
-- type: ss
-  server: 167.88.61.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 939
-- type: ss
-  server: 167.88.61.61
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 942
+  name: Rose | 🇺🇸 US | SS | 1133
 - type: ss
-  server: 169.197.142.83
+  server: 67.220.95.70
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 975
-- type: vless
-  server: 45.43.206.124
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (14)
+  name: Rose | 🇺🇸 US | SS | 1312
 - type: ss
-  server: 167.88.61.163
+  server: 172.111.38.103
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 940
+  name: Rose | 🇺🇸 US | SS | 989
 - type: ss
-  server: 167.88.61.6
+  server: 172.111.38.241
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 943
-- type: vmess
-  server: 45.43.206.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-66
-- type: vless
-  server: 45.43.206.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (10)
+  name: Rose | 🇺🇸 US | SS | 999
 - type: ss
-  server: 167.88.61.61
+  server: 216.106.176.197
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (5)
+  name: Rose | 🇺🇸 US | SS | 1079
 - type: ss
-  server: 176.126.194.45
+  server: 23.154.136.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1022
+  name: Rose | 🇺🇸 US | SS | 1109
 - type: ss
-  server: 76.9.109.45
+  server: 23.154.136.86
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-- type: vmess
-  server: 45.43.206.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 45.43.206.89
-  skip-cert-verify: true
-  name: node-71
-- type: vless
-  server: 45.43.206.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (42)
+  name: Rose | 🇺🇸 US | SS | 1115
 - type: ss
-  server: 76.9.109.72
+  server: 67.220.95.43
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (125)
+  name: Rose | 🇺🇸 US | SS | 1311
 - type: ss
-  server: 76.9.109.63
+  server: 172.111.38.211
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #7'
+  name: 🇺🇸_美国 (20)
 - type: ss
-  server: 76.9.109.45
+  server: 172.111.38.103
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸 美国 | USA
+  name: 🇺🇸_美国 (28)
 - type: ss
-  server: 139.64.164.118
+  server: 172.111.38.237
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (19)
+  name: Rose | 🇺🇸 US | SS | 998
 - type: ss
-  server: 76.9.109.54
+  server: 23.154.136.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (137)
+  name: Rose | 🇺🇸 US | SS | 1111
 - type: ss
-  server: 76.9.109.63
+  server: 23.154.136.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (155)
+  name: Rose | 🇺🇸 US | SS | 1112
 - type: ss
-  server: 139.64.165.174
+  server: 23.154.136.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 837
+  name: Rose | 🇺🇸 US | SS | 1114
 - type: ss
-  server: 76.9.109.27
+  server: 38.107.226.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1320
+  name: Rose | 🇺🇸 US | SS | 1129
 - type: ss
-  server: 76.9.109.81
+  server: 38.107.226.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1323
+  name: Rose | 🇺🇸 US | SS | 1135
 - type: ss
-  server: 76.9.109.18
+  server: 142.202.49.106
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (148)
+  name: Rose | 🇺🇸 US | SS | 844
 - type: ss
-  server: 76.9.109.45
+  server: 142.202.49.107
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (183)
+  name: Rose | 🇺🇸 US | SS | 845
 - type: ss
-  server: 139.64.164.118
+  server: 142.202.49.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 832
+  name: Rose | 🇺🇸 US | SS | 850
 - type: ss
-  server: 139.64.164.123
+  server: 172.111.38.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (63)
+  name: Rose | 🇺🇸 US | SS | 993
 - type: ss
-  server: 76.9.109.9
+  server: 67.220.95.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (142)
+  name: Rose | 🇺🇸 US | SS | 1307
 - type: ss
-  server: 76.9.109.27
+  server: 172.111.38.237
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (145)
+  name: 🇺🇸_美国 (74)
 - type: ss
-  server: 139.64.165.22
+  server: 45.86.51.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 838
+  name: Rose | 🇺🇸 US | SS | 642
 - type: ss
-  server: 66.163.114.236
+  server: 172.111.38.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1278
+  name: Rose | 🇺🇸 US | SS | 1000
 - type: ss
-  server: 76.9.109.18
+  server: 172.111.38.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1319
+  name: Rose | 🇺🇸 US | SS | 1004
 - type: ss
-  server: 76.9.109.54
+  server: 23.154.136.113
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇺🇸 美国 | USA #10'
+  name: Rose | 🇺🇸 US | SS | 1107
 - type: ss
-  server: 139.64.164.103
+  server: 38.107.226.37
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 831
+  name: Rose | 🇺🇸 US | SS | 1134
 - type: ss
-  server: 167.88.61.119
+  server: 66.163.122.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (7)
+  name: Rose | 🇺🇸 US | SS | 1279
 - type: ss
-  server: 76.9.109.81
+  server: 67.220.95.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (149)
+  name: Rose | 🇺🇸 US | SS | 1308
 - type: ss
-  server: 139.64.165.116
+  server: 172.111.38.114
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 836
+  name: Rose | 🇺🇸 US | SS | 990
 - type: ss
-  server: 139.64.165.116
+  server: 172.111.38.48
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (32)
-- type: hysteria2
-  server: 179.254.94.184
-  port: 8443
-  password: 0b396097d052915ef304b40d2bda6a2d
-  udp: true
-  sni: 179.254.94.184
-  skip-cert-verify: true
-  name: '@VPsave #1'
+  name: Rose | 🇺🇸 US | SS | 1001
 - type: ss
-  server: 139.64.164.90
+  server: 38.86.135.35
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 835
-- type: vmess
-  server: 176.126.194.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-99
-- type: vmess
-  server: 176.126.194.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-100
-- type: vmess
-  server: 176.126.194.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-101
-- type: vmess
-  server: 176.126.194.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 176.126.194.44
-  skip-cert-verify: true
-  name: node-102
-- type: vmess
-  server: 176.126.194.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-103
-- type: vmess
-  server: 176.126.194.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-104
-- type: vless
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (109)
+  name: Rose | 🇺🇸 US | SS | 1214
 - type: ss
-  server: 173.244.56.9
+  server: 15.204.247.244
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
   udp: true
-  name: Rose | 🇺🇸 US | SS | 766
-- type: vless
-  server: 176.126.194.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (99)
+  name: Rose | 🇺🇸 US | SS | 822
 - type: ss
-  server: 95.215.201.18
+  server: 142.202.49.109
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 626
+  name: Rose | 🇺🇸 US | SS | 847
 - type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 765
-- type: ss
-  server: 139.64.164.78
+  server: 172.111.38.69
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 834
-- type: vmess
-  server: 176.126.194.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 176.126.194.6
-  skip-cert-verify: true
-  name: node-111
-- type: vless
-  server: 45.43.192.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (26)
-- type: vmess
-  server: 158.173.4.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-113
-- type: vmess
-  server: 158.173.4.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-114
-- type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (94)
+  name: Rose | 🇺🇸 US | SS | 1003
 - type: ss
-  server: 176.126.194.45
+  server: 38.107.226.107
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-- type: vmess
-  server: 176.126.194.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: Rose | 🇺🇸 US | SS | 1128
+- type: ss
+  server: 38.86.135.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-117
-- type: vmess
-  server: 176.126.194.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: Rose | 🇺🇸 US | SS | 1212
+- type: ss
+  server: 172.111.38.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: tcp
-  tls: true
-  servername: 176.126.194.26
-  skip-cert-verify: true
-  name: node-118
-- type: vless
-  server: 176.126.194.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇺🇸_美国 (65)
+- type: ss
+  server: 172.111.38.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (93)
+  name: Rose | 🇺🇸 US | SS | 1005
+- type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 331
+- type: ss
+  server: 67.220.95.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1309
+- type: ss
+  server: 172.111.38.161
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 994
+- type: ss
+  server: 172.111.38.170
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
+- type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 823
+- type: ss
+  server: 142.202.49.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 851
+- type: ss
+  server: 38.86.135.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1210
+- type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 336
+- type: ss
+  server: 172.111.38.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (64)
+- type: ss
+  server: 142.202.49.80
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 849
+- type: ss
+  server: 172.111.38.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1002
+- type: ss
+  server: 23.154.136.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1110
+- type: ss
+  server: 185.155.103.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸 美国 | USA #9'
 - type: vmess
-  server: 176.126.194.33
+  server: 45.86.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1029,31 +462,23 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-  name: node-120
+  name: node-64
 - type: ss
-  server: 139.64.164.123
+  server: 142.202.48.23
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 833
-- type: vless
-  server: 176.126.194.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: Rose | 🇺🇸 US | SS | 842
+- type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (29)
+  name: Rose | 🇺🇸 US | SS | 1048
 - type: vless
-  server: 176.126.194.25
+  server: 172.111.38.129
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1066,107 +491,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (97)
+  name: 🇺🇸_美国 (56)
 - type: vmess
-  server: 176.126.194.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-124
-- type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (91)
-- type: vless
-  server: 176.126.194.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (107)
-- type: ss
-  server: 69.10.173.62
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1317
-- type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (95)
-- type: ss
-  server: 76.9.109.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1324
-- type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (90)
-- type: vmess
-  server: 158.173.4.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-131
-- type: vmess
-  server: 176.126.194.42
+  server: 45.86.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1174,55 +501,410 @@ proxies:
   udp: true
   network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: 45.86.51.15
   skip-cert-verify: true
-  name: node-132
-- type: vless
-  server: 176.126.194.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (106)
-- type: vless
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (100)
+  name: node-68
 - type: ss
-  server: 185.116.172.18
+  server: 169.197.141.182
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 553
+  name: Rose | 🇺🇸 US | SS | 960
 - type: ss
-  server: 108.181.9.202
-  port: 443
+  server: 169.197.141.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 956
+- type: ss
+  server: 173.232.186.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1019
+- type: ss
+  server: 38.91.101.242
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1239
+- type: ss
+  server: 176.116.33.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 396
+- type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 819
+- type: ss
+  server: 169.197.141.213
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 964
+- type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 638
+- type: ss
+  server: 173.232.186.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1017
+- type: ss
+  server: 169.197.141.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #22'
+- type: ss
+  server: 193.151.163.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 448
+- type: ss
+  server: 138.197.89.234
+  port: 28960
   cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1398
+  name: Rose | 🇺🇸 US | SS | 540
+- type: ss
+  server: 169.197.141.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 973
+- type: ss
+  server: 38.91.100.228
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1223
+- type: ss
+  server: 38.91.100.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1228
+- type: ss
+  server: 67.220.85.8
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1306
+- type: ss
+  server: 176.116.33.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 630
+- type: ss
+  server: 142.202.48.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 840
+- type: ss
+  server: 216.106.183.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1095
+- type: ss
+  server: 38.91.100.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1224
+- type: ss
+  server: 38.91.100.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1226
+- type: ss
+  server: 38.91.101.204
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1237
+- type: ss
+  server: 38.91.100.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1218
+- type: ss
+  server: 169.197.141.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 961
+- type: ss
+  server: 38.99.82.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1245
+- type: ss
+  server: 169.197.141.157
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 958
+- type: ss
+  server: 169.197.141.57
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 968
+- type: ss
+  server: 172.111.38.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 996
+- type: ss
+  server: 193.151.161.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 322
+- type: ss
+  server: 169.197.141.52
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 966
+- type: ss
+  server: 66.163.123.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1281
+- type: ss
+  server: 66.163.123.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1284
+- type: ss
+  server: 67.220.85.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1303
+- type: ss
+  server: 173.232.186.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1018
+- type: ss
+  server: 216.106.183.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1094
+- type: ss
+  server: 38.91.100.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1222
+- type: ss
+  server: 38.91.100.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1230
+- type: ss
+  server: 66.163.123.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1282
+- type: ss
+  server: 167.17.69.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 936
+- type: ss
+  server: 38.99.82.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1247
+- type: ss
+  server: 142.202.48.122
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 841
+- type: ss
+  server: 38.91.100.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1220
+- type: ss
+  server: 38.91.101.116
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1233
+- type: ss
+  server: 38.91.101.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1236
+- type: ss
+  server: 169.197.141.8
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (78)
+- type: ss
+  server: 38.91.100.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1219
+- type: ss
+  server: 38.91.100.50
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1227
+- type: ss
+  server: 38.99.82.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1246
+- type: ss
+  server: 169.197.141.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 970
+- type: ss
+  server: 38.91.100.76
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1229
+- type: ss
+  server: 38.91.101.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1234
+- type: ss
+  server: 169.197.141.53
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 967
+- type: ss
+  server: 169.197.141.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (21)
+- type: ss
+  server: 200.102.179.179
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 818
+- type: ss
+  server: 216.152.149.158
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1099
+- type: ss
+  server: 38.91.100.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1231
+- type: ss
+  server: 67.220.85.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1305
 - type: vless
-  server: 76.9.109.25
+  server: 173.232.186.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1231,103 +913,102 @@ proxies:
   tls: true
   servername: cloudflare.com
   skip-cert-verify: true
+  fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (169)
+  name: 🇺🇸_美国 (24)
 - type: ss
-  server: 67.220.70.102
+  server: 38.91.100.83
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1288
+  name: Rose | 🇺🇸 US | SS | 1232
 - type: ss
-  server: 158.173.6.209
+  server: 193.151.161.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-- type: vmess
-  server: 76.9.109.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-140
+  name: Rose | 🇺🇸 US | SS | 348
 - type: ss
-  server: 40.27.216.27
+  server: 149.40.57.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (171)
-- type: vmess
-  server: 76.9.109.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-142
-- type: vmess
-  server: 76.9.109.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-143
+  name: Rose | 🇺🇸 US | SS | 860
 - type: ss
-  server: 40.27.216.9
+  server: 167.17.69.4
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (135)
+  name: Rose | 🇺🇸 US | SS | 938
 - type: ss
-  server: 158.173.6.209
+  server: 151.245.168.8
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 905
-- type: vless
-  server: 45.43.192.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (75)
+  name: Rose | 🇺🇸 US | SS | 881
 - type: ss
-  server: 176.116.32.18
+  server: 38.91.100.31
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 502
+  name: Rose | 🇺🇸 US | SS | 1225
+- type: ss
+  server: 62.169.132.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 421
+- type: ss
+  server: 38.91.100.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1215
+- type: ss
+  server: 216.106.183.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1097
+- type: ss
+  server: 66.163.123.106
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1280
+- type: ss
+  server: 31.56.102.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 333
+- type: ss
+  server: 216.106.178.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1081
+- type: ss
+  server: 216.106.178.238
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1087
 - type: ss
   server: 40.27.216.45
   port: 19999
@@ -1336,116 +1017,26 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1250
 - type: ss
-  server: 158.173.6.9
+  server: 31.56.102.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸 美国 | USA-2
-- type: vmess
-  server: 76.9.109.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 76.9.109.53
-  skip-cert-verify: true
-  name: node-150
+  name: 🇺🇸_美国 (72)
 - type: ss
-  server: 40.27.216.63
+  server: 162.251.61.205
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1252
-- type: vmess
-  server: 76.9.109.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-152
-- type: vmess
-  server: 76.9.109.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-153
-- type: vmess
-  server: 76.9.109.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-154
+  name: Rose | 🇺🇸 US | SS | 918
 - type: ss
-  server: 84.20.18.99
+  server: 38.91.101.183
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (9)
-- type: ss
-  server: 158.173.6.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (83)
-- type: ss
-  server: 40.27.216.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (160)
-- type: ss
-  server: 40.27.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (170)
-- type: ss
-  server: 40.27.216.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-- type: ss
-  server: 45.129.133.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 334
-- type: ss
-  server: 40.27.216.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1251
+  name: Rose | 🇺🇸 US | SS | 1235
 - type: ss
   server: 40.27.216.72
   port: 19999
@@ -1454,92 +1045,54 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1253
 - type: ss
-  server: 40.27.216.9
+  server: 216.106.178.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1255
+  name: Rose | 🇺🇸 US | SS | 1080
 - type: ss
-  server: 173.232.182.162
+  server: 38.114.121.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1012
+  name: Rose | 🇺🇸 US | SS | 1146
 - type: ss
-  server: 95.173.217.121
+  server: 38.128.66.160
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1391
-- type: vmess
-  server: 76.9.109.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 76.9.109.6
-  skip-cert-verify: true
-  name: node-166
+  name: Rose | 🇺🇸 US | SS | 1164
 - type: ss
-  server: 40.27.216.45
+  server: 38.91.100.114
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (182)
+  name: Rose | 🇺🇸 US | SS | 1216
 - type: ss
-  server: 173.232.182.117
+  server: 31.56.102.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1011
+  name: Rose | 🇺🇸 US | SS | 321
 - type: ss
-  server: 173.232.182.45
+  server: 216.106.178.224
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1014
+  name: Rose | 🇺🇸 US | SS | 1082
 - type: ss
-  server: 173.232.182.54
+  server: 216.106.178.233
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1015
-- type: vmess
-  server: 76.9.109.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-171
-- type: ss
-  server: 40.27.216.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (176)
-- type: ss
-  server: 40.27.216.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (177)
+  name: Rose | 🇺🇸 US | SS | 1084
 - type: ss
   server: 40.27.216.54
   port: 19999
@@ -1548,19 +1101,131 @@ proxies:
   udp: true
   name: 🇺🇸_美国 (186)
 - type: ss
-  server: 173.232.182.36
+  server: 176.116.32.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1013
+  name: Rose | 🇺🇸 US | SS | 502
 - type: ss
-  server: 173.232.182.9
+  server: 149.40.57.133
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1016
+  name: Rose | 🇺🇸 US | SS | 859
+- type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 861
+- type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 862
+- type: ss
+  server: 216.106.183.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1096
+- type: ss
+  server: 38.114.121.53
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1151
+- type: ss
+  server: 216.106.178.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1085
+- type: ss
+  server: 31.56.102.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 400
+- type: ss
+  server: 162.251.61.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 923
+- type: ss
+  server: 169.197.141.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 955
+- type: ss
+  server: 216.106.178.230
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1083
+- type: ss
+  server: 216.106.178.242
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1089
+- type: ss
+  server: 38.83.113.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1203
+- type: ss
+  server: 62.169.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸 美国 | USA
+- type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (171)
+- type: ss
+  server: 40.27.216.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (160)
+- type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+- type: ss
+  server: 216.106.178.235
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1086
 - type: ss
   server: 40.27.216.27
   port: 19999
@@ -1576,512 +1241,12 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1254
 - type: ss
-  server: 173.232.182.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 3077
-- type: ss
-  server: 173.232.182.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (8)
-- type: ss
-  server: 84.20.18.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1366
-- type: ss
-  server: 95.173.217.115
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1387
-- type: ss
-  server: 95.173.217.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1390
-- type: vless
-  server: 172.252.128.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (41)
-- type: ss
-  server: 149.88.105.194
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 868
-- type: vless
-  server: 50.3.39.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸_美国 (12)
-- type: ss
-  server: 40.27.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1248
-- type: vmess
-  server: 76.9.109.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-188
-- type: ss
-  server: 167.88.62.69
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 947
-- type: ss
-  server: 167.88.62.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 946
-- type: ss
-  server: 167.88.62.7
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 948
-- type: ss
-  server: 216.106.178.235
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1086
-- type: ss
-  server: 38.64.138.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1184
-- type: ss
   server: 67.220.73.222
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   name: Rose | 🇺🇸 US | SS | 1295
-- type: ss
-  server: 87.249.134.166
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1369
-- type: ss
-  server: 149.88.105.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 869
-- type: ss
-  server: 162.251.60.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 914
-- type: ss
-  server: 216.106.178.230
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1083
-- type: ss
-  server: 216.106.178.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1085
-- type: ss
-  server: 216.106.178.79
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1090
-- type: ss
-  server: 216.152.155.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1101
-- type: ss
-  server: 162.251.60.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 909
-- type: ss
-  server: 216.106.178.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1089
-- type: ss
-  server: 38.128.66.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1164
-- type: ss
-  server: 38.68.134.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1200
-- type: ss
-  server: 38.83.113.51
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1204
-- type: ss
-  server: 38.68.134.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1202
-- type: ss
-  server: 67.220.73.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1294
-- type: ss
-  server: 162.251.61.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 923
-- type: ss
-  server: 167.88.62.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 944
-- type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1173
-- type: ss
-  server: 38.128.66.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1176
-- type: ss
-  server: 162.251.60.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 915
-- type: ss
-  server: 38.114.121.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1152
-- type: ss
-  server: 38.64.138.224
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1189
-- type: vmess
-  server: 95.215.201.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: node-216
-- type: ss
-  server: 162.251.61.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 922
-- type: ss
-  server: 167.88.62.4
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 945
-- type: ss
-  server: 38.128.66.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1174
-- type: ss
-  server: 38.64.138.59
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1196
-- type: ss
-  server: 38.68.134.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1201
-- type: vmess
-  server: 95.215.201.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: 95.215.201.8
-  skip-cert-verify: true
-  name: node-222
-- type: ss
-  server: 207.210.125.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 651
-- type: ss
-  server: 172.111.36.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 977
-- type: ss
-  server: 172.111.36.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 982
-- type: ss
-  server: 172.111.36.89
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 987
-- type: ss
-  server: 38.121.43.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1155
-- type: ss
-  server: 207.210.125.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 367
-- type: ss
-  server: 162.251.60.16
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 912
-- type: ss
-  server: 172.111.36.217
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 984
-- type: ss
-  server: 38.121.43.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1156
-- type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1157
-- type: ss
-  server: 172.111.36.222
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 985
-- type: ss
-  server: 216.152.155.208
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1100
-- type: ss
-  server: 38.64.138.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1197
-- type: ss
-  server: 38.83.113.52
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1205
-- type: ss
-  server: 172.111.36.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 978
-- type: ss
-  server: 172.111.36.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 979
-- type: ss
-  server: 38.64.138.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1180
-- type: ss
-  server: 38.68.134.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1199
-- type: ss
-  server: 207.210.125.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 530
-- type: ss
-  server: 157.254.251.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 535
-- type: ss
-  server: 172.111.36.159
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 980
-- type: ss
-  server: 38.114.121.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1148
-- type: ss
-  server: 38.121.43.165
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1154
-- type: ss
-  server: 38.83.113.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1206
 - type: ss
   server: 67.220.73.27
   port: 19999
@@ -2090,47 +1255,26 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1296
 - type: ss
-  server: 92.113.194.18
+  server: 87.249.134.166
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 545
+  name: Rose | 🇺🇸 US | SS | 1369
 - type: ss
-  server: 172.111.38.211
+  server: 40.27.216.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 997
+  name: Rose | 🇺🇸 US | SS | 1251
 - type: ss
-  server: 216.106.178.219
+  server: 40.27.216.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1081
-- type: ss
-  server: 38.128.66.157
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1163
-- type: ss
-  server: 38.64.138.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1183
-- type: ss
-  server: 38.64.138.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1191
+  name: Rose | 🇺🇸 US | SS | 1252
 - type: ss
   server: 67.220.73.178
   port: 19999
@@ -2146,712 +1290,26 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1293
 - type: ss
-  server: 162.251.61.205
+  server: 67.220.73.211
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 918
+  name: Rose | 🇺🇸 US | SS | 1294
 - type: ss
-  server: 162.251.61.218
+  server: 40.27.216.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 919
+  name: 🇺🇸_美国 (135)
 - type: ss
-  server: 162.251.61.225
+  server: 38.114.121.185
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 921
-- type: ss
-  server: 216.106.178.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1088
-- type: ss
-  server: 38.114.121.35
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1150
-- type: ss
-  server: 38.128.66.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1169
-- type: ss
-  server: 38.128.66.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1171
-- type: ss
-  server: 38.128.66.83
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1175
-- type: ss
-  server: 38.64.138.228
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1190
-- type: ss
-  server: 67.220.71.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1289
-- type: ss
-  server: 172.111.38.170
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
-- type: ss
-  server: 178.93.212.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (4)
-- type: ss
-  server: 178.93.212.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (33)
-- type: ss
-  server: 178.93.212.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (66)
-- type: ss
-  server: 173.249.164.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 599
-- type: ss
-  server: 178.93.212.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1025
-- type: ss
-  server: 178.93.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1030
-- type: ss
-  server: 178.93.212.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1037
-- type: ss
-  server: 178.93.212.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1038
-- type: ss
-  server: 178.93.212.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1042
-- type: ss
-  server: 178.93.212.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1044
-- type: ss
-  server: 216.152.155.240
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1102
-- type: ss
-  server: 38.114.121.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1146
-- type: ss
-  server: 38.128.66.190
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1166
-- type: ss
-  server: 38.64.138.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1181
-- type: ss
-  server: 38.64.138.253
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1192
-- type: ss
-  server: 38.64.138.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1198
-- type: ss
-  server: 38.83.113.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1207
-- type: ss
-  server: 92.113.194.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1378
-- type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-- type: ss
-  server: 162.251.61.109
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 916
-- type: ss
-  server: 172.111.38.48
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1001
-- type: ss
-  server: 178.93.212.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1026
-- type: ss
-  server: 38.128.66.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1167
-- type: ss
-  server: 38.83.113.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1203
-- type: ss
-  server: 178.93.212.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (18)
-- type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (50)
-- type: ss
-  server: 178.93.212.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (61)
-- type: ss
-  server: 178.93.212.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1029
-- type: ss
-  server: 178.93.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1034
-- type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1036
-- type: ss
-  server: 178.93.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1040
-- type: ss
-  server: 23.154.136.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1115
-- type: ss
-  server: 38.128.66.26
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1172
-- type: ss
-  server: 172.111.38.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (65)
-- type: ss
-  server: 178.93.212.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (21)
-- type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (45)
-- type: ss
-  server: 178.93.212.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇦 加拿大 | CAN #1'
-- type: ss
-  server: 178.93.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇦 加拿大 | CAN #5'
-- type: ss
-  server: 207.210.125.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 572
-- type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1031
-- type: ss
-  server: 178.93.212.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1032
-- type: ss
-  server: 178.93.212.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1045
-- type: ss
-  server: 38.128.66.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1162
-- type: ss
-  server: 38.64.138.196
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1187
-- type: ss
-  server: 38.64.138.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1188
-- type: ss
-  server: 67.220.71.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1291
-- type: ss
-  server: 178.93.212.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇦 加拿大 | CAN #1-2'
-- type: ss
-  server: 172.111.38.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (16)
-- type: ss
-  server: 178.93.212.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (6)
-- type: ss
-  server: 162.251.61.222
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 920
-- type: ss
-  server: 172.111.38.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 999
-- type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1033
-- type: ss
-  server: 216.106.178.224
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1082
-- type: ss
-  server: 216.106.178.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1087
-- type: ss
-  server: 38.114.121.182
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1147
-- type: ss
-  server: 38.128.66.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1165
-- type: ss
-  server: 38.128.66.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1168
-- type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大
-- type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (3)
-- type: ss
-  server: 172.111.38.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇺🇸_美国 (64)
-- type: ss
-  server: 162.251.60.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 911
-- type: ss
-  server: 172.111.36.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 976
-- type: ss
-  server: 172.111.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 988
-- type: ss
-  server: 178.93.212.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1035
-- type: ss
-  server: 38.114.121.145
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1144
-- type: ss
-  server: 38.64.138.148
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1186
-- type: ss
-  server: 38.64.138.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1193
-- type: ss
-  server: 38.64.138.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1195
-- type: ss
-  server: 178.93.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (8)
-- type: ss
-  server: 162.251.60.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 910
-- type: ss
-  server: 172.111.38.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1002
-- type: ss
-  server: 178.93.212.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1041
-- type: ss
-  server: 216.106.176.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1079
-- type: ss
-  server: 38.121.43.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1153
-- type: ss
-  server: 178.93.212.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇨🇦_加拿大 (7)
-- type: ss
-  server: 172.111.36.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 981
-- type: ss
-  server: 172.111.36.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 986
-- type: ss
-  server: 38.121.43.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1158
-- type: ss
-  server: 38.121.43.82
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1159
-- type: ss
-  server: 38.128.66.237
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1170
-- type: ss
-  server: 23.154.136.113
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #10'
-- type: ss
-  server: 172.111.36.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 983
-- type: ss
-  server: 67.220.85.8
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1306
-- type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇦 加拿大 | CAN #4'
-- type: ss
-  server: 173.249.164.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 362
-- type: ss
-  server: 23.154.136.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1113
-- type: ss
-  server: 172.111.38.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1004
-- type: ss
-  server: 178.93.212.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1028
-- type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇨🇦 CA | SS | 1039
-- type: ss
-  server: 38.91.100.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1219
+  name: Rose | 🇺🇸 US | SS | 1148
 - type: ss
   server: 62.169.132.9
   port: 19999
@@ -2860,6 +1318,413 @@ proxies:
   udp: true
   name: '🇺🇸[www.v2nodes.com] ss-US-1626... #11'
 - type: ss
+  server: 45.129.133.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 334
+- type: ss
+  server: 216.152.155.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1101
+- type: ss
+  server: 38.128.66.157
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1163
+- type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1184
+- type: ss
+  server: 38.64.138.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1193
+- type: vless
+  server: 169.197.141.183
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (33)
+- type: ss
+  server: 31.56.102.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 382
+- type: ss
+  server: 38.114.121.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1149
+- type: ss
+  server: 38.64.138.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1185
+- type: ss
+  server: 38.64.138.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1195
+- type: ss
+  server: 40.27.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1248
+- type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1255
+- type: ss
+  server: 162.251.61.16
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 917
+- type: ss
+  server: 38.128.66.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1172
+- type: ss
+  server: 38.64.138.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1180
+- type: ss
+  server: 38.64.138.253
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1192
+- type: ss
+  server: 38.83.113.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1206
+- type: ss
+  server: 67.220.73.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (15)
+- type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 327
+- type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 824
+- type: ss
+  server: 216.152.155.208
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1100
+- type: ss
+  server: 23.175.145.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1124
+- type: ss
+  server: 38.128.66.106
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1160
+- type: ss
+  server: 38.128.66.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1162
+- type: ss
+  server: 68.233.32.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1313
+- type: ss
+  server: 40.27.216.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (177)
+- type: ss
+  server: 152.233.17.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 888
+- type: ss
+  server: 162.251.60.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 911
+- type: ss
+  server: 38.114.121.145
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1144
+- type: ss
+  server: 38.128.66.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1176
+- type: ss
+  server: 38.64.138.224
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1189
+- type: ss
+  server: 40.27.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (170)
+- type: ss
+  server: 40.27.216.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (176)
+- type: ss
+  server: 38.128.66.237
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1170
+- type: ss
+  server: 38.128.66.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1169
+- type: ss
+  server: 38.64.138.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1183
+- type: ss
+  server: 38.64.138.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1194
+- type: ss
+  server: 23.175.145.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #4-2'
+- type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇦 加拿大 | CAN #5'
+- type: ss
+  server: 162.251.62.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 924
+- type: ss
+  server: 67.220.74.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1298
+- type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 649
+- type: ss
+  server: 149.88.105.194
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 868
+- type: ss
+  server: 38.91.101.50
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1240
+- type: ss
+  server: 40.27.216.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (182)
+- type: ss
+  server: 68.67.199.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 329
+- type: ss
+  server: 68.67.199.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 379
+- type: ss
+  server: 162.251.60.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 915
+- type: ss
+  server: 162.251.61.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 922
+- type: ss
+  server: 173.232.182.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1015
+- type: ss
+  server: 173.232.182.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1016
+- type: ss
+  server: 216.106.182.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1091
+- type: ss
+  server: 216.106.182.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1092
+- type: ss
+  server: 38.114.121.152
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1145
+- type: ss
+  server: 38.114.121.182
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1147
+- type: ss
+  server: 68.67.199.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1314
+- type: ss
+  server: 173.232.182.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (8)
+- type: ss
   server: 178.93.212.81
   port: 19999
   cipher: aes-256-gcm
@@ -2867,47 +1732,40 @@ proxies:
   udp: true
   name: 🇨🇦_加拿大 (2)
 - type: ss
-  server: 38.91.100.50
+  server: 178.93.212.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1227
+  name: 🇨🇦_加拿大 (6)
 - type: ss
-  server: 38.91.100.39
+  server: 216.106.182.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1226
+  name: 🇺🇸_美国 (53)
 - type: ss
-  server: 172.111.38.211
+  server: 178.93.212.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (20)
+  name: 🇨🇦_加拿大 (66)
 - type: ss
-  server: 167.17.69.231
+  server: 68.67.199.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 936
+  name: Rose | 🇺🇸 US | SS | 376
 - type: ss
-  server: 38.64.138.110
+  server: 68.67.199.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1182
-- type: ss
-  server: 66.163.123.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1281
+  name: Rose | 🇺🇸 US | SS | 508
 - type: ss
   server: 68.67.199.9
   port: 19999
@@ -2916,68 +1774,104 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 537
 - type: ss
-  server: 68.67.199.45
+  server: 216.122.186.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 620
+  name: Rose | 🇺🇸 US | SS | 643
 - type: ss
-  server: 149.40.57.134
+  server: 68.67.199.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 860
+  name: Rose | 🇺🇸 US | SS | 663
 - type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
   udp: true
-  name: Rose | 🇺🇸 US | SS | 862
+  name: Rose | 🇺🇸 US | SS | 734
 - type: ss
-  server: 172.111.38.143
+  server: 162.251.60.26
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 992
+  name: Rose | 🇺🇸 US | SS | 913
 - type: ss
-  server: 68.67.199.225
+  server: 172.111.36.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #3-2'
+  name: Rose | 🇺🇸 US | SS | 978
 - type: ss
-  server: 68.67.199.216
+  server: 173.232.182.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 332
+  name: Rose | 🇺🇸 US | SS | 1011
 - type: ss
-  server: 38.91.100.228
+  server: 173.232.182.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1223
+  name: Rose | 🇺🇸 US | SS | 1014
 - type: ss
-  server: 38.91.101.242
+  server: 178.93.212.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1239
+  name: Rose | 🇨🇦 CA | SS | 1030
 - type: ss
-  server: 185.215.132.18
+  server: 216.152.155.240
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 325
+  name: Rose | 🇺🇸 US | SS | 1102
+- type: ss
+  server: 68.67.199.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1315
+- type: ss
+  server: 68.67.199.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1316
+- type: vless
+  server: 38.91.100.190
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (59)
+- type: ss
+  server: 68.67.199.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 330
 - type: ss
   server: 68.67.199.126
   port: 19999
@@ -2993,138 +1887,187 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 529
 - type: ss
-  server: 68.67.199.144
+  server: 162.251.61.109
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 663
+  name: Rose | 🇺🇸 US | SS | 916
 - type: ss
-  server: 38.128.66.106
+  server: 167.88.62.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1160
+  name: Rose | 🇺🇸 US | SS | 946
 - type: ss
-  server: 38.91.100.114
+  server: 167.88.62.7
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1216
+  name: Rose | 🇺🇸 US | SS | 948
 - type: ss
-  server: 66.163.123.20
+  server: 178.93.212.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1283
+  name: Rose | 🇨🇦 CA | SS | 1034
 - type: ss
-  server: 67.220.71.29
+  server: 38.128.66.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1290
+  name: Rose | 🇺🇸 US | SS | 1173
 - type: ss
-  server: 62.169.132.9
+  server: 38.64.138.59
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸 美国 | USA-3
-- type: ss
-  server: 68.67.199.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 376
-- type: ss
-  server: 62.169.132.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 421
-- type: ss
-  server: 23.154.136.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1111
-- type: ss
-  server: 38.91.101.204
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1237
-- type: ss
-  server: 66.185.30.186
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 616
-- type: ss
-  server: 68.67.199.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 624
-- type: ss
-  server: 216.122.186.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 643
-- type: ss
-  server: 142.202.48.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 840
-- type: ss
-  server: 149.40.57.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 861
-- type: ss
-  server: 23.154.136.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: Rose | 🇺🇸 US | SS | 1112
+  name: Rose | 🇺🇸 US | SS | 1196
 - type: ss
   server: 68.67.199.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1316
+  name: 🇺🇸_美国 (57)
 - type: ss
-  server: 172.111.38.237
+  server: 193.151.160.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸_美国 (74)
+  name: Rose | 🇺🇸 US | SS | 438
 - type: ss
-  server: 68.67.199.135
+  server: 172.111.36.156
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 329
+  name: Rose | 🇺🇸 US | SS | 979
+- type: ss
+  server: 172.111.36.159
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 980
+- type: ss
+  server: 172.111.36.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 982
+- type: ss
+  server: 172.111.36.222
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 985
+- type: ss
+  server: 172.111.36.89
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 987
+- type: ss
+  server: 178.93.212.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1045
+- type: ss
+  server: 38.114.121.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1150
+- type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (45)
+- type: ss
+  server: 152.233.17.88
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 887
+- type: ss
+  server: 172.111.36.217
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 984
+- type: ss
+  server: 178.93.212.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1035
+- type: ss
+  server: 38.121.43.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1156
+- type: ss
+  server: 38.22.17.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1178
+- type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1179
+- type: ss
+  server: 38.64.138.228
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1190
+- type: ss
+  server: 178.93.212.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (8)
+- type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+- type: ss
+  server: 68.67.199.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 332
 - type: ss
   server: 185.215.132.9
   port: 19999
@@ -3133,6 +2076,27 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 407
 - type: ss
+  server: 162.251.60.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 914
+- type: ss
+  server: 178.93.212.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1031
+- type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1040
+- type: ss
   server: 216.122.186.9
   port: 19999
   cipher: aes-256-gcm
@@ -3140,430 +2104,1215 @@ proxies:
   udp: true
   name: Rose | 🇺🇸 US | SS | 1098
 - type: ss
-  server: 23.154.136.117
+  server: 38.121.43.112
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1108
+  name: Rose | 🇺🇸 US | SS | 1153
 - type: ss
-  server: 38.128.66.119
+  server: 38.121.43.165
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1161
+  name: Rose | 🇺🇸 US | SS | 1154
 - type: ss
-  server: 67.220.85.159
+  server: 38.121.43.181
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: Rose | 🇺🇸 US | SS | 1301
+  name: Rose | 🇺🇸 US | SS | 1155
+- type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1157
+- type: ss
+  server: 38.128.66.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1166
+- type: ss
+  server: 38.128.66.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1174
+- type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇦 加拿大 | CAN #1'
+- type: ss
+  server: 178.93.212.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (5)
+- type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 325
+- type: ss
+  server: 68.67.199.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 620
+- type: ss
+  server: 149.88.105.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 869
+- type: ss
+  server: 173.232.182.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1012
+- type: ss
+  server: 178.93.212.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1028
+- type: ss
+  server: 178.93.212.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1038
+- type: ss
+  server: 38.64.138.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1188
+- type: ss
+  server: 178.93.212.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (21)
+- type: ss
+  server: 172.111.36.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 977
+- type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1025
+- type: ss
+  server: 38.83.114.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1209
+- type: ss
+  server: 67.220.74.193
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1297
+- type: ss
+  server: 178.93.212.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (4)
+- type: ss
+  server: 178.93.212.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (18)
+- type: ss
+  server: 178.93.212.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (33)
+- type: ss
+  server: 207.210.125.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 572
+- type: ss
+  server: 167.88.62.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 947
+- type: ss
+  server: 178.93.212.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1029
+- type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1036
+- type: ss
+  server: 178.93.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1039
+- type: ss
+  server: 178.93.212.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1043
+- type: ss
+  server: 38.68.134.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1202
+- type: ss
+  server: 68.67.199.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+- type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇦 加拿大 | CAN #1-2'
+- type: ss
+  server: 23.82.138.28
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 410
+- type: ss
+  server: 207.210.125.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 651
+- type: ss
+  server: 178.93.212.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1037
+- type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1042
+- type: ss
+  server: 38.68.134.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1199
+- type: ss
+  server: 167.88.62.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 944
+- type: ss
+  server: 167.88.62.4
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 945
+- type: ss
+  server: 167.88.63.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 949
+- type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1033
+- type: ss
+  server: 178.93.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1041
+- type: ss
+  server: 178.93.212.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1044
+- type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (9)
+- type: ss
+  server: 23.108.41.71
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 476
+- type: ss
+  server: 207.210.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 530
+- type: ss
+  server: 38.68.134.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1200
+- type: ss
+  server: 178.93.212.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (50)
+- type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇦 加拿大 | CAN #4'
+- type: ss
+  server: 178.93.212.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1027
+- type: ss
+  server: 38.68.134.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1201
+- type: ss
+  server: 38.91.107.161
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1241
+- type: ss
+  server: 216.106.182.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (62)
+- type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (7)
+- type: ss
+  server: 157.254.251.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 535
+- type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1026
+- type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (3)
+- type: ss
+  server: 178.93.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大 (61)
+- type: ss
+  server: 68.67.199.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 624
+- type: ss
+  server: 169.197.140.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 953
+- type: ss
+  server: 38.128.66.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1168
+- type: ss
+  server: 178.93.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇨🇦_加拿大
+- type: vmess
+  server: 62.169.132.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: node-356
+- type: ss
+  server: 38.64.138.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1182
+- type: ss
+  server: 172.111.36.238
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 986
+- type: ss
+  server: 216.106.178.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1088
+- type: ss
+  server: 38.121.43.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1158
+- type: vless
+  server: 40.27.216.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸 美国 | USA-2
+- type: ss
+  server: 69.33.238.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 346
+- type: ss
+  server: 172.111.36.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 981
+- type: ss
+  server: 66.163.125.62
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1287
+- type: ss
+  server: 67.220.71.124
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1289
+- type: ss
+  server: 207.210.125.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 367
+- type: ss
+  server: 38.121.43.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1159
+- type: ss
+  server: 67.220.71.53
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1291
+- type: ss
+  server: 176.116.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🏳[www.v2nodes.com] ss- #23'
+- type: ss
+  server: 172.111.36.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 976
+- type: ss
+  server: 172.111.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 988
+- type: ss
+  server: 216.106.178.79
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1090
+- type: ss
+  server: 38.83.114.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1208
+- type: ss
+  server: 92.113.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1378
+- type: ss
+  server: 148.72.132.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (22)
+- type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 853
+- type: ss
+  server: 172.111.36.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 983
+- type: ss
+  server: 178.93.212.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇨🇦 CA | SS | 1032
+- type: ss
+  server: 216.106.182.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1093
+- type: ss
+  server: 38.91.107.188
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1242
+- type: ss
+  server: 38.91.107.244
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1243
+- type: ss
+  server: 67.220.71.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1290
+- type: ss
+  server: 176.116.35.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 594
+- type: ss
+  server: 148.72.132.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 857
+- type: ss
+  server: 148.72.132.155
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 858
+- type: ss
+  server: 38.128.66.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1167
+- type: ss
+  server: 178.93.212.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 乌克兰+V2CROSS.COM
+- type: vless
+  server: 40.27.216.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (71)
+- type: vless
+  server: 40.27.216.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (167)
+- type: ss
+  server: 169.197.140.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 954
+- type: ss
+  server: 38.128.66.185
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 1165
+- type: vmess
+  server: 40.27.216.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: 40.27.216.69
+  skip-cert-verify: true
+  name: node-392
+- type: ss
+  server: 162.251.62.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 925
+- type: vless
+  server: 40.27.216.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (25)
+- type: ss
+  server: 66.163.125.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (61)
+- type: ss
+  server: 140.150.199.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇺🇸_美国 (27)
+- type: vless
+  server: 31.56.102.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (37)
+- type: vless
+  server: 40.27.216.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸_美国 (76)
+- type: ss
+  server: 140.150.199.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 360
+- type: ss
+  server: 140.150.199.34
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: Rose | 🇺🇸 US | SS | 475
 proxy-groups:
 - name: PROXY
   type: select
   proxies: &id001
-  - 🇺🇸_美国 (2)
-  - Rose | 🇺🇸 US | SS | 469
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #8'
-  - Rose | 🇺🇸 US | SS | 669
-  - 🇺🇸_美国
-  - Rose | 🇺🇸 US | SS | 1258
-  - 🇺🇸_美国 (51)
-  - Rose | 🇺🇸 US | SS | 639
-  - Rose | 🇺🇸 US | SS | 706
-  - Rose | 🇺🇸 US | SS | 519
-  - 🇺🇸_美国 (46)
-  - Rose | 🇺🇸 US | SS | 1177
-  - Rose | 🇺🇸 US | SS | 601
-  - Rose | 🇺🇸 US | SS | 1126
-  - 🇬🇧[www.v2nodes.com] ss-GB-1626...
-  - Rose | 🇺🇸 US | SS | 712
-  - Rose | 🇺🇸 US | SS | 655
-  - Rose | 🇺🇸 US | SS | 950
-  - Rose | 🇺🇸 US | SS | 1052
-  - Rose | 🇺🇸 US | SS | 1260
-  - Rose | 🇺🇸 US | SS | 1327
-  - Rose | 🇺🇸 US | SS | 1328
-  - Rose | 🇺🇸 US | SS | 1344
-  - Rose | 🇺🇸 US | SS | 1345
-  - Rose | 🇺🇸 US | SS | 1347
-  - 🇺🇸_美国 (3)
-  - 🇺🇸_美国 (67)
-  - 🇺🇸_美国 (73)
-  - Rose | 🇺🇸 US | SS | 1053
-  - Rose | 🇺🇸 US | SS | 1259
-  - Rose | 🇺🇸 US | SS | 1330
-  - Rose | 🇺🇸 US | SS | 3078
-  - Rose | 🇺🇸 US | SS | 1326
-  - Rose | 🇺🇸 US | SS | 1377
-  - 🇺🇸_美国 (23)
-  - Rose | 🇺🇸 US | SS | 1051
-  - Rose | 🇺🇸 US | SS | 1325
-  - Rose | 🇺🇸 US | SS | 1346
-  - 🇺🇸_美国 (18)
-  - 🇺🇸_美国 (66)
-  - Rose | 🇺🇸 US | SS | 1329
-  - Rose | 🇺🇸 US | SS | 477
-  - Rose | 🇺🇸 US | SS | 1348
-  - Rose | 🇺🇸 US | SS | 904
-  - 🇺🇸_美国 (4)
-  - Rose | 🇺🇸 US | SS | 536
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #6'
-  - 🇺🇸_美国 (6)
-  - 🇺🇸_美国 (98)
-  - Rose | 🇺🇸 US | SS | 1021
-  - Rose | 🇺🇸 US | SS | 1020
-  - 🇺🇸_美国 (30)
-  - 🇬🇧 英国 | GBR
-  - 🇬🇧 英国 | GBR-2
-  - Rose | 🇺🇸 US | SS | 974
-  - Rose | 🇺🇸 US | SS | 608
-  - 🇺🇸_美国 (44)
-  - 🇺🇸_美国 (40)
-  - Rose | 🇺🇸 US | SS | 598
-  - Rose | 🇺🇸 US | SS | 939
-  - Rose | 🇺🇸 US | SS | 942
-  - Rose | 🇺🇸 US | SS | 975
-  - 🇺🇸_美国 (14)
-  - Rose | 🇺🇸 US | SS | 940
-  - Rose | 🇺🇸 US | SS | 943
-  - node-66
-  - 🇺🇸_美国 (10)
-  - 🇺🇸_美国 (5)
-  - Rose | 🇺🇸 US | SS | 1022
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - node-71
-  - 🇺🇸_美国 (42)
-  - 🇺🇸_美国 (125)
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #7'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸_美国 (19)
-  - 🇺🇸_美国 (137)
-  - 🇺🇸_美国 (155)
-  - Rose | 🇺🇸 US | SS | 837
-  - Rose | 🇺🇸 US | SS | 1320
-  - Rose | 🇺🇸 US | SS | 1323
-  - 🇺🇸_美国 (148)
-  - 🇺🇸_美国 (183)
-  - Rose | 🇺🇸 US | SS | 832
-  - 🇺🇸_美国 (63)
-  - 🇺🇸_美国 (142)
-  - 🇺🇸_美国 (145)
-  - Rose | 🇺🇸 US | SS | 838
-  - Rose | 🇺🇸 US | SS | 1278
-  - Rose | 🇺🇸 US | SS | 1319
-  - '🇺🇸 美国 | USA #10'
-  - Rose | 🇺🇸 US | SS | 831
-  - 🇺🇸_美国 (7)
-  - 🇺🇸_美国 (149)
-  - Rose | 🇺🇸 US | SS | 836
-  - 🇺🇸_美国 (32)
-  - '@VPsave #1'
-  - Rose | 🇺🇸 US | SS | 835
-  - node-99
-  - node-100
-  - node-101
-  - node-102
-  - node-103
-  - node-104
-  - 🇺🇸_美国 (109)
-  - Rose | 🇺🇸 US | SS | 766
-  - 🇺🇸_美国 (99)
-  - Rose | 🇺🇸 US | SS | 626
-  - Rose | 🇺🇸 US | SS | 765
-  - Rose | 🇺🇸 US | SS | 834
-  - node-111
-  - 🇺🇸_美国 (26)
-  - node-113
-  - node-114
-  - 🇺🇸_美国 (94)
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-  - node-117
-  - node-118
-  - 🇺🇸_美国 (93)
-  - node-120
-  - Rose | 🇺🇸 US | SS | 833
-  - 🇺🇸_美国 (29)
-  - 🇺🇸_美国 (97)
-  - node-124
-  - 🇺🇸_美国 (91)
-  - 🇺🇸_美国 (107)
-  - Rose | 🇺🇸 US | SS | 1317
-  - 🇺🇸_美国 (95)
-  - Rose | 🇺🇸 US | SS | 1324
-  - 🇺🇸_美国 (90)
-  - node-131
-  - node-132
-  - 🇺🇸_美国 (106)
-  - 🇺🇸_美国 (100)
-  - Rose | 🇺🇸 US | SS | 553
-  - Rose | 🇺🇸 US | SS | 1398
-  - 🇺🇸_美国 (169)
-  - Rose | 🇺🇸 US | SS | 1288
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  - node-140
-  - 🇺🇸_美国 (171)
-  - node-142
-  - node-143
-  - 🇺🇸_美国 (135)
-  - Rose | 🇺🇸 US | SS | 905
-  - 🇺🇸_美国 (75)
-  - Rose | 🇺🇸 US | SS | 502
+  - Rose | 🇺🇸 US | SS | 992
+  - Rose | 🇺🇸 US | SS | 1113
+  - Rose | 🇺🇸 US | SS | 1310
+  - 🇺🇸_美国 (16)
+  - 🇺🇸_美国 (48)
+  - Rose | 🇺🇸 US | SS | 494
+  - Rose | 🇺🇸 US | SS | 1132
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #10'
+  - Rose | 🇺🇸 US | SS | 846
+  - Rose | 🇺🇸 US | SS | 848
+  - Rose | 🇺🇸 US | SS | 991
+  - Rose | 🇺🇸 US | SS | 1133
+  - Rose | 🇺🇸 US | SS | 1312
+  - Rose | 🇺🇸 US | SS | 989
+  - Rose | 🇺🇸 US | SS | 999
+  - Rose | 🇺🇸 US | SS | 1079
+  - Rose | 🇺🇸 US | SS | 1109
+  - Rose | 🇺🇸 US | SS | 1115
+  - Rose | 🇺🇸 US | SS | 1311
+  - 🇺🇸_美国 (20)
+  - 🇺🇸_美国 (28)
+  - Rose | 🇺🇸 US | SS | 998
+  - Rose | 🇺🇸 US | SS | 1111
+  - Rose | 🇺🇸 US | SS | 1112
+  - Rose | 🇺🇸 US | SS | 1114
+  - Rose | 🇺🇸 US | SS | 1129
+  - Rose | 🇺🇸 US | SS | 1135
+  - Rose | 🇺🇸 US | SS | 844
+  - Rose | 🇺🇸 US | SS | 845
+  - Rose | 🇺🇸 US | SS | 850
+  - Rose | 🇺🇸 US | SS | 993
+  - Rose | 🇺🇸 US | SS | 1307
+  - 🇺🇸_美国 (74)
+  - Rose | 🇺🇸 US | SS | 642
+  - Rose | 🇺🇸 US | SS | 1000
+  - Rose | 🇺🇸 US | SS | 1004
+  - Rose | 🇺🇸 US | SS | 1107
+  - Rose | 🇺🇸 US | SS | 1134
+  - Rose | 🇺🇸 US | SS | 1279
+  - Rose | 🇺🇸 US | SS | 1308
+  - Rose | 🇺🇸 US | SS | 990
+  - Rose | 🇺🇸 US | SS | 1001
+  - Rose | 🇺🇸 US | SS | 1214
+  - Rose | 🇺🇸 US | SS | 822
+  - Rose | 🇺🇸 US | SS | 847
+  - Rose | 🇺🇸 US | SS | 1003
+  - Rose | 🇺🇸 US | SS | 1128
+  - Rose | 🇺🇸 US | SS | 1212
+  - 🇺🇸_美国 (65)
+  - Rose | 🇺🇸 US | SS | 1005
+  - Rose | 🇺🇸 US | SS | 331
+  - Rose | 🇺🇸 US | SS | 1309
+  - Rose | 🇺🇸 US | SS | 994
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
+  - Rose | 🇺🇸 US | SS | 823
+  - Rose | 🇺🇸 US | SS | 851
+  - Rose | 🇺🇸 US | SS | 1210
+  - Rose | 🇺🇸 US | SS | 336
+  - 🇺🇸_美国 (64)
+  - Rose | 🇺🇸 US | SS | 849
+  - Rose | 🇺🇸 US | SS | 1002
+  - Rose | 🇺🇸 US | SS | 1110
+  - '🇺🇸 美国 | USA #9'
+  - node-64
+  - Rose | 🇺🇸 US | SS | 842
+  - Rose | 🇺🇸 US | SS | 1048
+  - 🇺🇸_美国 (56)
+  - node-68
+  - Rose | 🇺🇸 US | SS | 960
+  - Rose | 🇺🇸 US | SS | 956
+  - Rose | 🇺🇸 US | SS | 1019
+  - Rose | 🇺🇸 US | SS | 1239
+  - Rose | 🇺🇸 US | SS | 396
+  - Rose | 🇺🇸 US | SS | 819
+  - Rose | 🇺🇸 US | SS | 964
+  - Rose | 🇺🇸 US | SS | 638
+  - Rose | 🇺🇸 US | SS | 1017
+  - '🏳[www.v2nodes.com] ss- #22'
+  - Rose | 🇺🇸 US | SS | 448
+  - Rose | 🇺🇸 US | SS | 540
+  - Rose | 🇺🇸 US | SS | 973
+  - Rose | 🇺🇸 US | SS | 1223
+  - Rose | 🇺🇸 US | SS | 1228
+  - Rose | 🇺🇸 US | SS | 1306
+  - Rose | 🇺🇸 US | SS | 630
+  - Rose | 🇺🇸 US | SS | 840
+  - Rose | 🇺🇸 US | SS | 1095
+  - Rose | 🇺🇸 US | SS | 1224
+  - Rose | 🇺🇸 US | SS | 1226
+  - Rose | 🇺🇸 US | SS | 1237
+  - Rose | 🇺🇸 US | SS | 1218
+  - Rose | 🇺🇸 US | SS | 961
+  - Rose | 🇺🇸 US | SS | 1245
+  - Rose | 🇺🇸 US | SS | 958
+  - Rose | 🇺🇸 US | SS | 968
+  - Rose | 🇺🇸 US | SS | 996
+  - Rose | 🇺🇸 US | SS | 322
+  - Rose | 🇺🇸 US | SS | 966
+  - Rose | 🇺🇸 US | SS | 1281
+  - Rose | 🇺🇸 US | SS | 1284
+  - Rose | 🇺🇸 US | SS | 1303
+  - Rose | 🇺🇸 US | SS | 1018
+  - Rose | 🇺🇸 US | SS | 1094
+  - Rose | 🇺🇸 US | SS | 1222
+  - Rose | 🇺🇸 US | SS | 1230
+  - Rose | 🇺🇸 US | SS | 1282
+  - Rose | 🇺🇸 US | SS | 936
+  - Rose | 🇺🇸 US | SS | 1247
+  - Rose | 🇺🇸 US | SS | 841
+  - Rose | 🇺🇸 US | SS | 1220
+  - Rose | 🇺🇸 US | SS | 1233
+  - Rose | 🇺🇸 US | SS | 1236
+  - 🇺🇸_美国 (78)
+  - Rose | 🇺🇸 US | SS | 1219
+  - Rose | 🇺🇸 US | SS | 1227
+  - Rose | 🇺🇸 US | SS | 1246
+  - Rose | 🇺🇸 US | SS | 970
+  - Rose | 🇺🇸 US | SS | 1229
+  - Rose | 🇺🇸 US | SS | 1234
+  - Rose | 🇺🇸 US | SS | 967
+  - 🇺🇸_美国 (21)
+  - Rose | 🇺🇸 US | SS | 818
+  - Rose | 🇺🇸 US | SS | 1099
+  - Rose | 🇺🇸 US | SS | 1231
+  - Rose | 🇺🇸 US | SS | 1305
+  - 🇺🇸_美国 (24)
+  - Rose | 🇺🇸 US | SS | 1232
+  - Rose | 🇺🇸 US | SS | 348
+  - Rose | 🇺🇸 US | SS | 860
+  - Rose | 🇺🇸 US | SS | 938
+  - Rose | 🇺🇸 US | SS | 881
+  - Rose | 🇺🇸 US | SS | 1225
+  - Rose | 🇺🇸 US | SS | 421
+  - Rose | 🇺🇸 US | SS | 1215
+  - Rose | 🇺🇸 US | SS | 1097
+  - Rose | 🇺🇸 US | SS | 1280
+  - Rose | 🇺🇸 US | SS | 333
+  - Rose | 🇺🇸 US | SS | 1081
+  - Rose | 🇺🇸 US | SS | 1087
   - Rose | 🇺🇸 US | SS | 1250
-  - 🇺🇸 美国 | USA-2
-  - node-150
-  - Rose | 🇺🇸 US | SS | 1252
-  - node-152
-  - node-153
-  - node-154
-  - 🇺🇸_美国 (9)
-  - 🇺🇸_美国 (83)
-  - 🇺🇸_美国 (160)
-  - 🇺🇸_美国 (170)
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  - Rose | 🇺🇸 US | SS | 334
-  - Rose | 🇺🇸 US | SS | 1251
+  - 🇺🇸_美国 (72)
+  - Rose | 🇺🇸 US | SS | 918
+  - Rose | 🇺🇸 US | SS | 1235
   - Rose | 🇺🇸 US | SS | 1253
-  - Rose | 🇺🇸 US | SS | 1255
-  - Rose | 🇺🇸 US | SS | 1012
-  - Rose | 🇺🇸 US | SS | 1391
-  - node-166
-  - 🇺🇸_美国 (182)
-  - Rose | 🇺🇸 US | SS | 1011
-  - Rose | 🇺🇸 US | SS | 1014
-  - Rose | 🇺🇸 US | SS | 1015
-  - node-171
-  - 🇺🇸_美国 (176)
-  - 🇺🇸_美国 (177)
+  - Rose | 🇺🇸 US | SS | 1080
+  - Rose | 🇺🇸 US | SS | 1146
+  - Rose | 🇺🇸 US | SS | 1164
+  - Rose | 🇺🇸 US | SS | 1216
+  - Rose | 🇺🇸 US | SS | 321
+  - Rose | 🇺🇸 US | SS | 1082
+  - Rose | 🇺🇸 US | SS | 1084
   - 🇺🇸_美国 (186)
-  - Rose | 🇺🇸 US | SS | 1013
-  - Rose | 🇺🇸 US | SS | 1016
+  - Rose | 🇺🇸 US | SS | 502
+  - Rose | 🇺🇸 US | SS | 859
+  - Rose | 🇺🇸 US | SS | 861
+  - Rose | 🇺🇸 US | SS | 862
+  - Rose | 🇺🇸 US | SS | 1096
+  - Rose | 🇺🇸 US | SS | 1151
+  - Rose | 🇺🇸 US | SS | 1085
+  - Rose | 🇺🇸 US | SS | 400
+  - Rose | 🇺🇸 US | SS | 923
+  - Rose | 🇺🇸 US | SS | 955
+  - Rose | 🇺🇸 US | SS | 1083
+  - Rose | 🇺🇸 US | SS | 1089
+  - Rose | 🇺🇸 US | SS | 1203
+  - 🇺🇸 美国 | USA
+  - 🇺🇸_美国 (171)
+  - 🇺🇸_美国 (160)
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  - Rose | 🇺🇸 US | SS | 1086
   - Rose | 🇺🇸 US | SS | 1249
   - Rose | 🇺🇸 US | SS | 1254
-  - Rose | 🇺🇸 US | SS | 3077
-  - 🇺🇸_美国 (8)
-  - Rose | 🇺🇸 US | SS | 1366
-  - Rose | 🇺🇸 US | SS | 1387
-  - Rose | 🇺🇸 US | SS | 1390
-  - 🇺🇸_美国 (41)
-  - Rose | 🇺🇸 US | SS | 868
-  - 🇺🇸_美国 (12)
-  - Rose | 🇺🇸 US | SS | 1248
-  - node-188
-  - Rose | 🇺🇸 US | SS | 947
-  - Rose | 🇺🇸 US | SS | 946
-  - Rose | 🇺🇸 US | SS | 948
-  - Rose | 🇺🇸 US | SS | 1086
-  - Rose | 🇺🇸 US | SS | 1184
   - Rose | 🇺🇸 US | SS | 1295
-  - Rose | 🇺🇸 US | SS | 1369
-  - Rose | 🇺🇸 US | SS | 869
-  - Rose | 🇺🇸 US | SS | 914
-  - Rose | 🇺🇸 US | SS | 1083
-  - Rose | 🇺🇸 US | SS | 1085
-  - Rose | 🇺🇸 US | SS | 1090
-  - Rose | 🇺🇸 US | SS | 1101
-  - Rose | 🇺🇸 US | SS | 909
-  - Rose | 🇺🇸 US | SS | 1089
-  - Rose | 🇺🇸 US | SS | 1164
-  - Rose | 🇺🇸 US | SS | 1200
-  - Rose | 🇺🇸 US | SS | 1204
-  - Rose | 🇺🇸 US | SS | 1202
-  - Rose | 🇺🇸 US | SS | 1294
-  - Rose | 🇺🇸 US | SS | 923
-  - Rose | 🇺🇸 US | SS | 944
-  - Rose | 🇺🇸 US | SS | 1173
-  - Rose | 🇺🇸 US | SS | 1176
-  - Rose | 🇺🇸 US | SS | 915
-  - Rose | 🇺🇸 US | SS | 1152
-  - Rose | 🇺🇸 US | SS | 1189
-  - node-216
-  - Rose | 🇺🇸 US | SS | 922
-  - Rose | 🇺🇸 US | SS | 945
-  - Rose | 🇺🇸 US | SS | 1174
-  - Rose | 🇺🇸 US | SS | 1196
-  - Rose | 🇺🇸 US | SS | 1201
-  - node-222
-  - Rose | 🇺🇸 US | SS | 651
-  - Rose | 🇺🇸 US | SS | 977
-  - Rose | 🇺🇸 US | SS | 982
-  - Rose | 🇺🇸 US | SS | 987
-  - Rose | 🇺🇸 US | SS | 1155
-  - Rose | 🇺🇸 US | SS | 367
-  - Rose | 🇺🇸 US | SS | 912
-  - Rose | 🇺🇸 US | SS | 984
-  - Rose | 🇺🇸 US | SS | 1156
-  - Rose | 🇺🇸 US | SS | 1157
-  - Rose | 🇺🇸 US | SS | 985
-  - Rose | 🇺🇸 US | SS | 1100
-  - Rose | 🇺🇸 US | SS | 1197
-  - Rose | 🇺🇸 US | SS | 1205
-  - Rose | 🇺🇸 US | SS | 978
-  - Rose | 🇺🇸 US | SS | 979
-  - Rose | 🇺🇸 US | SS | 1180
-  - Rose | 🇺🇸 US | SS | 1199
-  - Rose | 🇺🇸 US | SS | 530
-  - Rose | 🇺🇸 US | SS | 535
-  - Rose | 🇺🇸 US | SS | 980
-  - Rose | 🇺🇸 US | SS | 1148
-  - Rose | 🇺🇸 US | SS | 1154
-  - Rose | 🇺🇸 US | SS | 1206
   - Rose | 🇺🇸 US | SS | 1296
-  - Rose | 🇺🇸 US | SS | 545
-  - Rose | 🇺🇸 US | SS | 997
-  - Rose | 🇺🇸 US | SS | 1081
-  - Rose | 🇺🇸 US | SS | 1163
-  - Rose | 🇺🇸 US | SS | 1183
-  - Rose | 🇺🇸 US | SS | 1191
+  - Rose | 🇺🇸 US | SS | 1369
+  - Rose | 🇺🇸 US | SS | 1251
+  - Rose | 🇺🇸 US | SS | 1252
   - Rose | 🇺🇸 US | SS | 1292
   - Rose | 🇺🇸 US | SS | 1293
-  - Rose | 🇺🇸 US | SS | 918
-  - Rose | 🇺🇸 US | SS | 919
-  - Rose | 🇺🇸 US | SS | 921
-  - Rose | 🇺🇸 US | SS | 1088
-  - Rose | 🇺🇸 US | SS | 1150
-  - Rose | 🇺🇸 US | SS | 1169
-  - Rose | 🇺🇸 US | SS | 1171
-  - Rose | 🇺🇸 US | SS | 1175
-  - Rose | 🇺🇸 US | SS | 1190
-  - Rose | 🇺🇸 US | SS | 1289
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
-  - 🇨🇦_加拿大 (4)
-  - 🇨🇦_加拿大 (33)
-  - 🇨🇦_加拿大 (66)
-  - Rose | 🇺🇸 US | SS | 599
-  - Rose | 🇨🇦 CA | SS | 1025
-  - Rose | 🇨🇦 CA | SS | 1030
-  - Rose | 🇨🇦 CA | SS | 1037
-  - Rose | 🇨🇦 CA | SS | 1038
-  - Rose | 🇨🇦 CA | SS | 1042
-  - Rose | 🇨🇦 CA | SS | 1044
-  - Rose | 🇺🇸 US | SS | 1102
-  - Rose | 🇺🇸 US | SS | 1146
-  - Rose | 🇺🇸 US | SS | 1166
-  - Rose | 🇺🇸 US | SS | 1181
-  - Rose | 🇺🇸 US | SS | 1192
-  - Rose | 🇺🇸 US | SS | 1198
-  - Rose | 🇺🇸 US | SS | 1207
-  - Rose | 🇺🇸 US | SS | 1378
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - Rose | 🇺🇸 US | SS | 916
-  - Rose | 🇺🇸 US | SS | 1001
-  - Rose | 🇨🇦 CA | SS | 1026
-  - Rose | 🇺🇸 US | SS | 1167
-  - Rose | 🇺🇸 US | SS | 1203
-  - 🇨🇦_加拿大 (18)
-  - 🇨🇦_加拿大 (50)
-  - 🇨🇦_加拿大 (61)
-  - Rose | 🇨🇦 CA | SS | 1029
-  - Rose | 🇨🇦 CA | SS | 1034
-  - Rose | 🇨🇦 CA | SS | 1036
-  - Rose | 🇨🇦 CA | SS | 1040
-  - Rose | 🇺🇸 US | SS | 1115
-  - Rose | 🇺🇸 US | SS | 1172
-  - 🇺🇸_美国 (65)
-  - 🇨🇦_加拿大 (21)
-  - 🇨🇦_加拿大 (45)
-  - '🇨🇦 加拿大 | CAN #1'
-  - '🇨🇦 加拿大 | CAN #5'
-  - Rose | 🇺🇸 US | SS | 572
-  - Rose | 🇨🇦 CA | SS | 1031
-  - Rose | 🇨🇦 CA | SS | 1032
-  - Rose | 🇨🇦 CA | SS | 1045
-  - Rose | 🇺🇸 US | SS | 1162
-  - Rose | 🇺🇸 US | SS | 1187
-  - Rose | 🇺🇸 US | SS | 1188
-  - Rose | 🇺🇸 US | SS | 1291
-  - '🇨🇦 加拿大 | CAN #1-2'
-  - 🇺🇸_美国 (16)
-  - 🇨🇦_加拿大 (6)
-  - Rose | 🇺🇸 US | SS | 920
-  - Rose | 🇺🇸 US | SS | 999
-  - Rose | 🇨🇦 CA | SS | 1033
-  - Rose | 🇺🇸 US | SS | 1082
-  - Rose | 🇺🇸 US | SS | 1087
-  - Rose | 🇺🇸 US | SS | 1147
-  - Rose | 🇺🇸 US | SS | 1165
-  - Rose | 🇺🇸 US | SS | 1168
-  - 🇨🇦_加拿大
-  - 🇨🇦_加拿大 (3)
-  - 🇺🇸_美国 (64)
-  - Rose | 🇺🇸 US | SS | 911
-  - Rose | 🇺🇸 US | SS | 976
-  - Rose | 🇺🇸 US | SS | 988
-  - Rose | 🇨🇦 CA | SS | 1035
-  - Rose | 🇺🇸 US | SS | 1144
-  - Rose | 🇺🇸 US | SS | 1186
-  - Rose | 🇺🇸 US | SS | 1193
-  - Rose | 🇺🇸 US | SS | 1195
-  - 🇨🇦_加拿大 (8)
-  - Rose | 🇺🇸 US | SS | 910
-  - Rose | 🇺🇸 US | SS | 1002
-  - Rose | 🇨🇦 CA | SS | 1041
-  - Rose | 🇺🇸 US | SS | 1079
-  - Rose | 🇺🇸 US | SS | 1153
-  - 🇨🇦_加拿大 (7)
-  - Rose | 🇺🇸 US | SS | 981
-  - Rose | 🇺🇸 US | SS | 986
-  - Rose | 🇺🇸 US | SS | 1158
-  - Rose | 🇺🇸 US | SS | 1159
-  - Rose | 🇺🇸 US | SS | 1170
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #10'
-  - Rose | 🇺🇸 US | SS | 983
-  - Rose | 🇺🇸 US | SS | 1306
-  - '🇨🇦 加拿大 | CAN #4'
-  - Rose | 🇺🇸 US | SS | 362
-  - Rose | 🇺🇸 US | SS | 1113
-  - Rose | 🇺🇸 US | SS | 1004
-  - Rose | 🇨🇦 CA | SS | 1028
-  - Rose | 🇨🇦 CA | SS | 1039
-  - Rose | 🇺🇸 US | SS | 1219
+  - Rose | 🇺🇸 US | SS | 1294
+  - 🇺🇸_美国 (135)
+  - Rose | 🇺🇸 US | SS | 1148
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #11'
+  - Rose | 🇺🇸 US | SS | 334
+  - Rose | 🇺🇸 US | SS | 1101
+  - Rose | 🇺🇸 US | SS | 1163
+  - Rose | 🇺🇸 US | SS | 1184
+  - Rose | 🇺🇸 US | SS | 1193
+  - 🇺🇸_美国 (33)
+  - Rose | 🇺🇸 US | SS | 382
+  - Rose | 🇺🇸 US | SS | 1149
+  - Rose | 🇺🇸 US | SS | 1185
+  - Rose | 🇺🇸 US | SS | 1195
+  - Rose | 🇺🇸 US | SS | 1248
+  - Rose | 🇺🇸 US | SS | 1255
+  - Rose | 🇺🇸 US | SS | 917
+  - Rose | 🇺🇸 US | SS | 1172
+  - Rose | 🇺🇸 US | SS | 1180
+  - Rose | 🇺🇸 US | SS | 1192
+  - Rose | 🇺🇸 US | SS | 1206
+  - 🇺🇸_美国 (15)
+  - Rose | 🇨🇦 CA | SS | 327
+  - Rose | 🇨🇦 CA | SS | 824
+  - Rose | 🇺🇸 US | SS | 1100
+  - Rose | 🇺🇸 US | SS | 1124
+  - Rose | 🇺🇸 US | SS | 1160
+  - Rose | 🇺🇸 US | SS | 1162
+  - Rose | 🇺🇸 US | SS | 1313
+  - 🇺🇸_美国 (177)
+  - Rose | 🇺🇸 US | SS | 888
+  - Rose | 🇺🇸 US | SS | 911
+  - Rose | 🇺🇸 US | SS | 1144
+  - Rose | 🇺🇸 US | SS | 1176
+  - Rose | 🇺🇸 US | SS | 1189
+  - 🇺🇸_美国 (170)
+  - 🇺🇸_美国 (176)
+  - Rose | 🇺🇸 US | SS | 1170
+  - Rose | 🇺🇸 US | SS | 1169
+  - Rose | 🇺🇸 US | SS | 1183
+  - Rose | 🇺🇸 US | SS | 1194
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #4-2'
+  - '🇨🇦 加拿大 | CAN #5'
+  - Rose | 🇺🇸 US | SS | 924
+  - Rose | 🇺🇸 US | SS | 1298
+  - Rose | 🇺🇸 US | SS | 649
+  - Rose | 🇺🇸 US | SS | 868
+  - Rose | 🇺🇸 US | SS | 1240
+  - 🇺🇸_美国 (182)
+  - Rose | 🇺🇸 US | SS | 329
+  - Rose | 🇺🇸 US | SS | 379
+  - Rose | 🇺🇸 US | SS | 915
+  - Rose | 🇺🇸 US | SS | 922
+  - Rose | 🇺🇸 US | SS | 1015
+  - Rose | 🇺🇸 US | SS | 1016
+  - Rose | 🇺🇸 US | SS | 1091
+  - Rose | 🇺🇸 US | SS | 1092
+  - Rose | 🇺🇸 US | SS | 1145
+  - Rose | 🇺🇸 US | SS | 1147
+  - Rose | 🇺🇸 US | SS | 1314
+  - 🇺🇸_美国 (8)
   - 🇨🇦_加拿大 (2)
-  - Rose | 🇺🇸 US | SS | 1227
-  - Rose | 🇺🇸 US | SS | 1226
-  - 🇺🇸_美国 (20)
-  - Rose | 🇺🇸 US | SS | 936
-  - Rose | 🇺🇸 US | SS | 1182
-  - Rose | 🇺🇸 US | SS | 1281
+  - 🇨🇦_加拿大 (6)
+  - 🇺🇸_美国 (53)
+  - 🇨🇦_加拿大 (66)
+  - Rose | 🇺🇸 US | SS | 376
+  - Rose | 🇺🇸 US | SS | 508
   - Rose | 🇺🇸 US | SS | 537
-  - Rose | 🇺🇸 US | SS | 620
-  - Rose | 🇺🇸 US | SS | 860
-  - Rose | 🇺🇸 US | SS | 862
-  - Rose | 🇺🇸 US | SS | 992
-  - '🇺🇸[www.v2nodes.com] ss-US-1626... #3-2'
-  - Rose | 🇺🇸 US | SS | 332
-  - Rose | 🇺🇸 US | SS | 1223
-  - Rose | 🇺🇸 US | SS | 1239
-  - Rose | 🇺🇸 US | SS | 325
+  - Rose | 🇺🇸 US | SS | 643
+  - Rose | 🇺🇸 US | SS | 663
+  - Rose | 🇺🇸 US | SS | 734
+  - Rose | 🇺🇸 US | SS | 913
+  - Rose | 🇺🇸 US | SS | 978
+  - Rose | 🇺🇸 US | SS | 1011
+  - Rose | 🇺🇸 US | SS | 1014
+  - Rose | 🇨🇦 CA | SS | 1030
+  - Rose | 🇺🇸 US | SS | 1102
+  - Rose | 🇺🇸 US | SS | 1315
+  - Rose | 🇺🇸 US | SS | 1316
+  - 🇺🇸_美国 (59)
+  - Rose | 🇺🇸 US | SS | 330
   - Rose | 🇺🇸 US | SS | 527
   - Rose | 🇺🇸 US | SS | 529
-  - Rose | 🇺🇸 US | SS | 663
-  - Rose | 🇺🇸 US | SS | 1160
-  - Rose | 🇺🇸 US | SS | 1216
-  - Rose | 🇺🇸 US | SS | 1283
-  - Rose | 🇺🇸 US | SS | 1290
-  - 🇺🇸 美国 | USA-3
-  - Rose | 🇺🇸 US | SS | 376
-  - Rose | 🇺🇸 US | SS | 421
-  - Rose | 🇺🇸 US | SS | 1111
-  - Rose | 🇺🇸 US | SS | 1237
-  - Rose | 🇺🇸 US | SS | 616
-  - Rose | 🇺🇸 US | SS | 624
-  - Rose | 🇺🇸 US | SS | 643
-  - Rose | 🇺🇸 US | SS | 840
-  - Rose | 🇺🇸 US | SS | 861
-  - Rose | 🇺🇸 US | SS | 1112
-  - Rose | 🇺🇸 US | SS | 1316
-  - 🇺🇸_美国 (74)
-  - Rose | 🇺🇸 US | SS | 329
+  - Rose | 🇺🇸 US | SS | 916
+  - Rose | 🇺🇸 US | SS | 946
+  - Rose | 🇺🇸 US | SS | 948
+  - Rose | 🇨🇦 CA | SS | 1034
+  - Rose | 🇺🇸 US | SS | 1173
+  - Rose | 🇺🇸 US | SS | 1196
+  - 🇺🇸_美国 (57)
+  - Rose | 🇺🇸 US | SS | 438
+  - Rose | 🇺🇸 US | SS | 979
+  - Rose | 🇺🇸 US | SS | 980
+  - Rose | 🇺🇸 US | SS | 982
+  - Rose | 🇺🇸 US | SS | 985
+  - Rose | 🇺🇸 US | SS | 987
+  - Rose | 🇨🇦 CA | SS | 1045
+  - Rose | 🇺🇸 US | SS | 1150
+  - 🇨🇦_加拿大 (45)
+  - Rose | 🇺🇸 US | SS | 887
+  - Rose | 🇺🇸 US | SS | 984
+  - Rose | 🇨🇦 CA | SS | 1035
+  - Rose | 🇺🇸 US | SS | 1156
+  - Rose | 🇺🇸 US | SS | 1178
+  - Rose | 🇺🇸 US | SS | 1179
+  - Rose | 🇺🇸 US | SS | 1190
+  - 🇨🇦_加拿大 (8)
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  - Rose | 🇺🇸 US | SS | 332
   - Rose | 🇺🇸 US | SS | 407
+  - Rose | 🇺🇸 US | SS | 914
+  - Rose | 🇨🇦 CA | SS | 1031
+  - Rose | 🇨🇦 CA | SS | 1040
   - Rose | 🇺🇸 US | SS | 1098
-  - Rose | 🇺🇸 US | SS | 1108
-  - Rose | 🇺🇸 US | SS | 1161
-  - Rose | 🇺🇸 US | SS | 1301
+  - Rose | 🇺🇸 US | SS | 1153
+  - Rose | 🇺🇸 US | SS | 1154
+  - Rose | 🇺🇸 US | SS | 1155
+  - Rose | 🇺🇸 US | SS | 1157
+  - Rose | 🇺🇸 US | SS | 1166
+  - Rose | 🇺🇸 US | SS | 1174
+  - '🇨🇦 加拿大 | CAN #1'
+  - 🇨🇦_加拿大 (5)
+  - Rose | 🇺🇸 US | SS | 325
+  - Rose | 🇺🇸 US | SS | 620
+  - Rose | 🇺🇸 US | SS | 869
+  - Rose | 🇺🇸 US | SS | 1012
+  - Rose | 🇨🇦 CA | SS | 1028
+  - Rose | 🇨🇦 CA | SS | 1038
+  - Rose | 🇺🇸 US | SS | 1188
+  - 🇨🇦_加拿大 (21)
+  - Rose | 🇺🇸 US | SS | 977
+  - Rose | 🇨🇦 CA | SS | 1025
+  - Rose | 🇺🇸 US | SS | 1209
+  - Rose | 🇺🇸 US | SS | 1297
+  - 🇨🇦_加拿大 (4)
+  - 🇨🇦_加拿大 (18)
+  - 🇨🇦_加拿大 (33)
+  - Rose | 🇺🇸 US | SS | 572
+  - Rose | 🇺🇸 US | SS | 947
+  - Rose | 🇨🇦 CA | SS | 1029
+  - Rose | 🇨🇦 CA | SS | 1036
+  - Rose | 🇨🇦 CA | SS | 1039
+  - Rose | 🇨🇦 CA | SS | 1043
+  - Rose | 🇺🇸 US | SS | 1202
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  - '🇨🇦 加拿大 | CAN #1-2'
+  - Rose | 🇺🇸 US | SS | 410
+  - Rose | 🇺🇸 US | SS | 651
+  - Rose | 🇨🇦 CA | SS | 1037
+  - Rose | 🇨🇦 CA | SS | 1042
+  - Rose | 🇺🇸 US | SS | 1199
+  - Rose | 🇺🇸 US | SS | 944
+  - Rose | 🇺🇸 US | SS | 945
+  - Rose | 🇺🇸 US | SS | 949
+  - Rose | 🇨🇦 CA | SS | 1033
+  - Rose | 🇨🇦 CA | SS | 1041
+  - Rose | 🇨🇦 CA | SS | 1044
+  - 🇨🇦_加拿大 (9)
+  - Rose | 🇺🇸 US | SS | 476
+  - Rose | 🇺🇸 US | SS | 530
+  - Rose | 🇺🇸 US | SS | 1200
+  - 🇨🇦_加拿大 (50)
+  - '🇨🇦 加拿大 | CAN #4'
+  - Rose | 🇨🇦 CA | SS | 1027
+  - Rose | 🇺🇸 US | SS | 1201
+  - Rose | 🇺🇸 US | SS | 1241
+  - 🇺🇸_美国 (62)
+  - 🇨🇦_加拿大 (7)
+  - Rose | 🇺🇸 US | SS | 535
+  - Rose | 🇨🇦 CA | SS | 1026
+  - 🇨🇦_加拿大 (3)
+  - 🇨🇦_加拿大 (61)
+  - Rose | 🇺🇸 US | SS | 624
+  - Rose | 🇺🇸 US | SS | 953
+  - Rose | 🇺🇸 US | SS | 1168
+  - 🇨🇦_加拿大
+  - node-356
+  - Rose | 🇺🇸 US | SS | 1182
+  - Rose | 🇺🇸 US | SS | 986
+  - Rose | 🇺🇸 US | SS | 1088
+  - Rose | 🇺🇸 US | SS | 1158
+  - 🇺🇸 美国 | USA-2
+  - Rose | 🇺🇸 US | SS | 346
+  - Rose | 🇺🇸 US | SS | 981
+  - Rose | 🇺🇸 US | SS | 1287
+  - Rose | 🇺🇸 US | SS | 1289
+  - Rose | 🇺🇸 US | SS | 367
+  - Rose | 🇺🇸 US | SS | 1159
+  - Rose | 🇺🇸 US | SS | 1291
+  - '🏳[www.v2nodes.com] ss- #23'
+  - Rose | 🇺🇸 US | SS | 976
+  - Rose | 🇺🇸 US | SS | 988
+  - Rose | 🇺🇸 US | SS | 1090
+  - Rose | 🇺🇸 US | SS | 1208
+  - Rose | 🇺🇸 US | SS | 1378
+  - 🇺🇸_美国 (22)
+  - Rose | 🇺🇸 US | SS | 853
+  - Rose | 🇺🇸 US | SS | 983
+  - Rose | 🇨🇦 CA | SS | 1032
+  - Rose | 🇺🇸 US | SS | 1093
+  - Rose | 🇺🇸 US | SS | 1242
+  - Rose | 🇺🇸 US | SS | 1243
+  - Rose | 🇺🇸 US | SS | 1290
+  - Rose | 🇺🇸 US | SS | 594
+  - Rose | 🇺🇸 US | SS | 857
+  - Rose | 🇺🇸 US | SS | 858
+  - Rose | 🇺🇸 US | SS | 1167
+  - 乌克兰+V2CROSS.COM
+  - 🇺🇸_美国 (71)
+  - 🇺🇸_美国 (167)
+  - Rose | 🇺🇸 US | SS | 954
+  - Rose | 🇺🇸 US | SS | 1165
+  - node-392
+  - Rose | 🇺🇸 US | SS | 925
+  - 🇺🇸_美国 (25)
+  - 🇺🇸_美国 (61)
+  - 🇺🇸_美国 (27)
+  - 🇺🇸_美国 (37)
+  - 🇺🇸_美国 (76)
+  - Rose | 🇺🇸 US | SS | 360
+  - Rose | 🇺🇸 US | SS | 475
 - name: 自动选择
   type: url-test
   proxies: *id001
